@@ -1,6 +1,63 @@
 {
-  "generated_at": "2026-11-30T20:16:25Z",
+  "generated_at": "2026-12-03T09:04:50Z",
   "papers": [
+    {
+      "title": "C-PHAST: Compositional Port-Hamiltonian World Models for Structured Dynamics Transfer",
+      "summary": "Predicting how a physical system behaves after a structural change, such as wiring a new generator into a power grid or reusing a leg model on another robot, is hard because the proposed configuration has no training data and testing it directly risks failure. We introduce C-PHAST, a compositional port-Hamiltonian world model that separates how components store and dissipate energy from how they interact. Repeated components share one learned local law, while power-preserving interconnections assemble them into new configurations without retraining and infer hidden starting states from partial measurement histories. For known linear systems, we establish when one component's damping drains energy from another and when an existing sensor improves estimation of a hidden state elsewhere. We also derive error margins under which predictions certify which of two proposed configurations scores better. Across microgrid reconfiguration, partial-sensing forecasting, and zero-shot quadruped transfer, C-PHAST outperforms compositional and black-box baselines. On real Boston Dynamics Spot recordings, a compact composed model matches far larger unconstrained world models on battery-cost movement selection. Probing those exact trained models without refitting exposes what trajectory replay conceals. Unconstrained baselines fit gait correlations and break under direct torque, coasting, or payload changes, whereas C-PHAST learns causal mechanics that stay passive, equivariant, and physically editable without retraining.",
+      "url": "http://arxiv.org/abs/2612.03677v1",
+      "authors": [
+        "Shubham Bhardwaj",
+        "Chandrajit Bajaj"
+      ],
+      "updated": "2026-12-02"
+    },
+    {
+      "title": "Neural Energy Pumping-Damping: Underactuated Orbital Stabilisation With Approximate Matching",
+      "summary": "Orbital stabilisation, the task of achieving stable periodic behaviour, is central to many systems from electric motors to walking robots. This task is particularly challenging when underactuated, where conventional controllers often cancel nonlinearities. Analytical energy pumping-damping (EPD) avoids this cancellation through an energy-based structure but requires solving partial differential equations, the matching conditions, which typically admit solutions only under restrictive assumptions. Learning-based control increasingly embeds structure for reliability, offering a way to relax these analytical requirements. We propose neural energy pumping-damping (NEPD), a passivity-inspired approach where neural networks learn approximate matching solutions within a partitioned port-Hamiltonian form, enforcing the EPD structure everywhere by construction. This structure promotes periodicity, gives controllers interpretable as energy pumping and damping, and allows convergence rates to be retuned post-training. NEPD converges beyond the training region on a cart-pole and induction motor, and even stabilises a Pendubot orbit defined by a virtual holonomic constraint, where exact matching is not possible off orbit. Stable periodic behaviour can thus be learned with interpretable, port-Hamiltonian structure, even with approximate matching.",
+      "url": "http://arxiv.org/abs/2612.03669v1",
+      "authors": [
+        "Owen M. Brook",
+        "Andrew Wynn",
+        "Urban Fasel"
+      ],
+      "updated": "2026-12-02"
+    },
+    {
+      "title": "Spectral Bias in Linear Port-Hamiltonian System Identification",
+      "summary": "Spectral bias commonly refers to the tendency of neural networks to learn low-frequency components before high-frequency ones. In this paper, we study the analogous question in linear system identification from state data, where the relevant spectral components are the modes of the system. For an unstructured model trained by gradient flow, the learning speeds are determined by the eigenvalues of the state covariance. By relating this covariance to the system dynamics, we show that the order in which the system modes are learned depends mainly on modal damping. We find that the port-Hamiltonian (pH) parametrization makes the learning times of the modes more uniform, which reduces the spectral bias. These results are illustrated with a mass-spring-damper chain and an RLC ladder.",
+      "url": "http://arxiv.org/abs/2612.03655v1",
+      "authors": [
+        "Achraf El Messaoudi",
+        "Karim Cherifi",
+        "Yann Le Gorrec",
+        "Yongxin Wu"
+      ],
+      "updated": "2026-12-02"
+    },
+    {
+      "title": "Direct gradient modelling for efficient port-Hamiltonian neural networks",
+      "summary": "Port-Hamiltonian neural networks learn passive models of physical systems directly from input-output data. Their dynamics depend on the Hamiltonian, which describes the system's stored energy, only through its gradient. Existing methods obtain the gradient via automatic differentiation of a neural Hamiltonian function. This paper utilizes a gradient network to directly model the Hamiltonian gradient. The resulting model remains port-Hamiltonian while omitting the differentiation step. The effectiveness of direct gradient modelling is tested against the automatic differentiation method on a simulated mass-spring-damper system and the real-world cascaded tanks benchmark. The proposed method attains better accuracy while using fewer parameters and achieving a more reliable learning procedure.",
+      "url": "http://arxiv.org/abs/2611.39631v1",
+      "authors": [
+        "Jussi Särkilahti",
+        "Gé Jan Ember van Otterdijk",
+        "Sadegh Ebrahimkhani",
+        "Junyi Li",
+        "Marko Hinkkanen",
+        "Maarten Schoukens"
+      ],
+      "updated": "2026-11-29"
+    },
+    {
+      "title": "Structure-Preserving Nonstandard Finite Difference Methods for Port-Hamiltonian Systems",
+      "summary": "We propose a structure-preserving nonstandard finite difference (NSFD) method for linear and nonlinear port-Hamiltonian (pH) systems. It combines Mickens's nonlocal discretization rules, discrete gradients of the Hamiltonian, and structure-preserving approximations of the interconnection and dissipation operators. The key idea is to separate structural preservation (via discrete gradients) from dynamic consistency (via nonstandard denominator functions). Under symmetry and positive semidefiniteness conditions on the discrete structure operators, we prove an exact discrete power balance and discrete passivity for every solved step, and give sufficient conditions for invariance and equilibrium preservation. Continuous-time equilibria are exact equilibria of the scalar scheme's step equation. At nondegenerate energy minima, the linearized scheme is a Cayley transform that reproduces the linear stability type for every admissible positive denominator; broader stability results require explicit solvability and spectral conditions. The denominator, constructed from the spectrum of the linearized pH vector field, can reproduce characteristic frequencies, dissipation rates, or the linearized flow at an equilibrium while preserving the pH structure. Because discrete-gradient stepping is of midpoint type, the locally exact scalar denominators belong to the hyperbolic tangent family $φ(h)=(2/λ)\\tanh(λh/2)$, not the exponential family $φ(h)=(e^{λh}-1)/λ$ of Euler-type NSFD schemes; the latter would lower the order from two to one. For linear systems, exact matrix denominators yield step-dependent pH representations whose structure operators converge to the continuous ones at second order. Numerical experiments on conservative, dissipative, nonlinear, and forced benchmarks confirm the theory and quantify the gain over standard discrete-gradient integrators.",
+      "url": "http://arxiv.org/abs/2611.38472v1",
+      "authors": [
+        "Matthias Ehrhardt",
+        "Manh Tuan Hoang"
+      ],
+      "updated": "2026-11-28"
+    },
     {
       "title": "Learning in the Passive Space: End-to-End Muti-Order Port-Hamiltonian Macromodeling",
       "summary": "Accurate transient signal- and power-integrity simulation requires compact state-space macromodels that remain strictly passive across all frequencies. Conventional electromagnetic (EM) macromodeling requires minutes to hours of full-wave simulation, whereas both rational fitters and learned frequency-response surrogates rely on post-hoc fitting or passivity perturbation that degrades accuracy without guaranteeing full-spectrum passivity. We present a graph-to-state-space learning framework that optimizes directly within the passive space to map physical layouts to multi-order port-Hamiltonian (pH) macromodels. The network combines a heterogeneous layout-graph encoder with a complete, prefix-nested pH parameterization that assembles unconstrained outputs into a Lyapunov-stable, continuous-frequency passive realization, and slicing its leading $k$ states directly yields valid order-$k$ macromodels in one forward pass without post-hoc model order reduction. Using a geometric-mean multi-order loss and a progressive order-growth curriculum, we train all orders directly on observable S-parameters without reference state-space realizations. Experiments on 27k unseen test structures from a 270k-structure advanced-packaging dataset show that our method reduces mean S-parameter error by 42% on average (up to 65%) compared with MFT-NNLS, MATLAB RF Toolbox, and Ansys Genequiv fitted to ground-truth EM responses, with zero passivity violations among all 459,000 exported realizations. Each layout is mapped to macromodels in 36-85 ms (11,000-39,000 times faster than EM-based flows), and re-evaluation on denoised multi-solve EM references confirms reduced sensitivity to single-solve numerical jitter that per-structure fitters partially absorb.",
@@ -208,59 +265,6 @@
         "Claudia Totzeck"
       ],
       "updated": "2026-11-06"
-    },
-    {
-      "title": "PH-Symb : Sparse symbolic identification of nonlinear port-Hamiltonian systems using Kolmogorov-Arnold networks",
-      "summary": "The paper introduces PH-Symb, a novel symbolic structure-preserving identification method, that combines Kolmogorov Arnold networks and sparse regression to build explicit port-Hamiltonian (pH) models from data. Unlike other Machine Learning or neural pH approaches, PH-Symb recovers physically interpretable and explicit-symbolic components and enforces pH structure by construction. It also introduces a new normalization method that preserves the pH structure. It allows handling both identification from input-state-output (ISO) data and input-output (IO) data, and applications show it delivers interpretable models and lower errors than neural baselines on synthetic and real-world systems.",
-      "url": "http://arxiv.org/abs/2611.09334v1",
-      "authors": [
-        "Achraf El Messaoudi",
-        "Karim Cherifi",
-        "Yann Le Gorrec",
-        "Yongxin Wu"
-      ],
-      "updated": "2026-11-06"
-    },
-    {
-      "title": "Koopman Generator Decomposition for Port-Hamiltonian Systems",
-      "summary": "Port-Hamiltonian energy balance and Koopman approximation describe different aspects of nonlinear dynamics. This paper distinguishes exact observable identities, measure-dependent Galerkin projections, constrained surrogate identification, and certification of a controller on the nonlinear plant. Conservative weak skewness requires compatible measure and boundary conditions. Dissipative positivity belongs to the metric bracket; it does not generally make the projected first-order dissipative derivation positive. We give an explicit fixed-metric compatibility condition and a constant--Hamiltonian dictionary obstruction, and state the assumptions under which surrogate certificates imply plant bounds. A reproduced pendulum experiment illustrates the practical gap: its learned controller admits an exact shaped-energy certificate on the nonlinear plant, although its fitted quadratic storage is not a plant Lyapunov function and its archived residual-norm diagnostic is uninformative. These conclusions use the specified plant structure; they are not generic finite-data guarantees. The bracket, projection, and Lyapunov arguments are positioned relative to existing structured identification and residual-aware control methods.",
-      "url": "http://arxiv.org/abs/2603.17849v3",
-      "authors": [
-        "Victor M. Preciado"
-      ],
-      "updated": "2026-11-04"
-    },
-    {
-      "title": "Descriptor representations of geometric port-Hamiltonian systems on Hilbert spaces",
-      "summary": "We establish conversions in both directions between geometric and descriptor representations of linear port-Hamiltonian systems on infinite-dimensional Hilbert spaces. For the geometric-to-descriptor conversion, we represent the possibly multivalued inverse Dirac relation by a skew-adjoint operator on enlarged Hilbert spaces, retaining the original operator-domain restrictions. The construction accommodates internal and external ports. We show that the conversions preserve trajectories and the power balance. An incompressible Kelvin--Voigt solid illustrates the results.",
-      "url": "http://arxiv.org/abs/2611.06080v1",
-      "authors": [
-        "Anna Fischer",
-        "Timo Reis"
-      ],
-      "updated": "2026-11-04"
-    },
-    {
-      "title": "Discovering Phase Space Structure in Learned Hamiltonian Systems",
-      "summary": "Mechanics-inspired neural networks provide physically structured models of dynamical systems, but typically assume access to the coordinates in which the underlying dynamics are expressed. While recent generative approaches relax this assumption, they remain limited in their ability to jointly model different dynamical regimes and discover interpretable latent structure. We introduce Structured Phase Space GAN (SPS-GAN), a conditional generative framework that learns mechanical dynamics and discovers latent phase-space structure from Cartesian trajectories or video observations. We achieve this by combining adversarial generation with port-Hamiltonian latent dynamics and extending cyclic-coordinate regularization to account for dissipation and forcing. This formulation supports conservative, dissipative, and forced systems while encouraging compact latent representations from which active degrees of freedom can be identified. Experiments on simulated and real-world systems demonstrate improved trajectory accuracy and video generation quality over competitive baselines, while identifying active latent dimensions consistent with the expected effective degrees of freedom and recovering physically interpretable coordinates across observation modalities and dynamical regimes.",
-      "url": "http://arxiv.org/abs/2509.23003v4",
-      "authors": [
-        "Yulong Yang",
-        "Jiayin Liu",
-        "Vineet Bansal",
-        "Christine Allen-Blanchette"
-      ],
-      "updated": "2026-11-04"
-    },
-    {
-      "title": "Comparing model representations and fitting methods for port-Hamiltonian system identification",
-      "summary": "Port-Hamiltonian models describe physical systems by separating stored energy, dissipation and external inputs. Learning such models from data requires a choice of representation and fitting method. We compare using neural networks, analytic expressions and combinations of the two for representing the different components of the port-Hamiltonian system, and compare fitting the models with gradient-based optimisation or sparse regression. Testing on simulations of mechanical and electrical systems, with and without added noise, we present prediction accuracy and computational cost of the different approaches.",
-      "url": "http://arxiv.org/abs/2611.05031v1",
-      "authors": [
-        "Sølve Eidnes",
-        "Håkon Noren Myhr"
-      ],
-      "updated": "2026-11-03"
     }
   ]
 }
