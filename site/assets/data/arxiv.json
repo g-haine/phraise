@@ -1,6 +1,27 @@
 {
-  "generated_at": "2026-12-03T09:04:50Z",
+  "generated_at": "2026-12-07T20:47:34Z",
   "papers": [
+    {
+      "title": "Stochastic-LegONet: Structure-preserving dynamical low-rank uncertainty propagation with reusable neural operator blocks",
+      "summary": "We present Stochastic-LegONet, a rank-adaptive, structure-preserving method for time-dependent partial differential equations with random inputs. The equation is assembled from reusable blocks: scalar generators, learned once and then frozen, act through coefficient ports that carry the random input, so that the same generators serve different equations and probability laws without retraining. All blocks advance one low-rank factorization of the weighted ensemble, whose physical and stochastic bases adapt within every block action. Paired enrichment adds the directions that are new in both bases, which one-sided basis updates miss within a splitting substep. Dissipative and Hamiltonian blocks keep the decay or conservation of their generators after recompression, up to explicit tolerances. For Hamiltonian blocks, cotangent enrichment and a minimum-norm skew correction reduce the mismatch between the reduced and Galerkin fields. We prove a first-order finite-horizon error bound that separates the block approximation, closure, mismatch, integration, and recompression errors. On Allen-Cahn, Burgers, and advection-diffusion-reaction problems with up to $60$ random dimensions, two frozen generators give terminal state errors below $0.9\\%$ relative to the full ensemble in the three rollout comparisons, lower terminal errors than Fourier neural operator and DeepONet time-steppers trained for each problem, and speedups of $5.04$-$19.2\\times$. In the Allen-Cahn sample-size study, peak GPU memory is reduced by factors of $4.14$-$6.30$.",
+      "url": "http://arxiv.org/abs/2612.07839v1",
+      "authors": [
+        "Cindy Xiangrui Kong",
+        "Yueqi Wang",
+        "Guang Lin"
+      ],
+      "updated": "2026-12-04"
+    },
+    {
+      "title": "Learning in the Passive Space: End-to-End Multi-Order Port-Hamiltonian Macromodeling",
+      "summary": "Accurate transient signal- and power-integrity simulation requires compact state-space macromodels that remain strictly passive across all frequencies. Conventional electromagnetic (EM) macromodeling requires minutes to hours of full-wave simulation, whereas both rational fitters and learned frequency-response surrogates rely on post-hoc fitting or passivity perturbation that degrades accuracy without guaranteeing full-spectrum passivity. We present a graph-to-state-space learning framework that optimizes directly within the passive space to map physical layouts to multi-order port-Hamiltonian (pH) macromodels. The network combines a heterogeneous layout-graph encoder with a complete, prefix-nested pH parameterization that assembles unconstrained outputs into a Lyapunov-stable, continuous-frequency passive realization, and slicing its leading $k$ states directly yields valid order-$k$ macromodels in one forward pass without post-hoc model order reduction. Using a geometric-mean multi-order loss and a progressive order-growth curriculum, we train all orders directly on observable S-parameters without reference state-space realizations. Experiments on 27k unseen test structures from a 270k-structure advanced-packaging dataset show that our method reduces mean S-parameter error by 42% on average (up to 65%) compared with MFT-NNLS, MATLAB RF Toolbox, and Ansys Genequiv fitted to ground-truth EM responses, with zero passivity violations among all 459,000 exported realizations. Each layout is mapped to macromodels in 36-85 ms (11,000-39,000 times faster than EM-based flows), and re-evaluation on denoised multi-solve EM references confirms reduced sensitivity to single-solve numerical jitter that per-structure fitters partially absorb.",
+      "url": "http://arxiv.org/abs/2611.28778v4",
+      "authors": [
+        "Benchao Zhu",
+        "Keren Zhu"
+      ],
+      "updated": "2026-12-04"
+    },
     {
       "title": "C-PHAST: Compositional Port-Hamiltonian World Models for Structured Dynamics Transfer",
       "summary": "Predicting how a physical system behaves after a structural change, such as wiring a new generator into a power grid or reusing a leg model on another robot, is hard because the proposed configuration has no training data and testing it directly risks failure. We introduce C-PHAST, a compositional port-Hamiltonian world model that separates how components store and dissipate energy from how they interact. Repeated components share one learned local law, while power-preserving interconnections assemble them into new configurations without retraining and infer hidden starting states from partial measurement histories. For known linear systems, we establish when one component's damping drains energy from another and when an existing sensor improves estimation of a hidden state elsewhere. We also derive error margins under which predictions certify which of two proposed configurations scores better. Across microgrid reconfiguration, partial-sensing forecasting, and zero-shot quadruped transfer, C-PHAST outperforms compositional and black-box baselines. On real Boston Dynamics Spot recordings, a compact composed model matches far larger unconstrained world models on battery-cost movement selection. Probing those exact trained models without refitting exposes what trajectory replay conceals. Unconstrained baselines fit gait correlations and break under direct torque, coasting, or payload changes, whereas C-PHAST learns causal mechanics that stay passive, equivariant, and physically editable without retraining.",
@@ -57,16 +78,6 @@
         "Manh Tuan Hoang"
       ],
       "updated": "2026-11-28"
-    },
-    {
-      "title": "Learning in the Passive Space: End-to-End Muti-Order Port-Hamiltonian Macromodeling",
-      "summary": "Accurate transient signal- and power-integrity simulation requires compact state-space macromodels that remain strictly passive across all frequencies. Conventional electromagnetic (EM) macromodeling requires minutes to hours of full-wave simulation, whereas both rational fitters and learned frequency-response surrogates rely on post-hoc fitting or passivity perturbation that degrades accuracy without guaranteeing full-spectrum passivity. We present a graph-to-state-space learning framework that optimizes directly within the passive space to map physical layouts to multi-order port-Hamiltonian (pH) macromodels. The network combines a heterogeneous layout-graph encoder with a complete, prefix-nested pH parameterization that assembles unconstrained outputs into a Lyapunov-stable, continuous-frequency passive realization, and slicing its leading $k$ states directly yields valid order-$k$ macromodels in one forward pass without post-hoc model order reduction. Using a geometric-mean multi-order loss and a progressive order-growth curriculum, we train all orders directly on observable S-parameters without reference state-space realizations. Experiments on 27k unseen test structures from a 270k-structure advanced-packaging dataset show that our method reduces mean S-parameter error by 42% on average (up to 65%) compared with MFT-NNLS, MATLAB RF Toolbox, and Ansys Genequiv fitted to ground-truth EM responses, with zero passivity violations among all 459,000 exported realizations. Each layout is mapped to macromodels in 36-85 ms (11,000-39,000 times faster than EM-based flows), and re-evaluation on denoised multi-solve EM references confirms reduced sensitivity to single-solve numerical jitter that per-structure fitters partially absorb.",
-      "url": "http://arxiv.org/abs/2611.28778v3",
-      "authors": [
-        "Benchao Zhu",
-        "Keren Zhu"
-      ],
-      "updated": "2026-11-27"
     },
     {
       "title": "Algebraic Constraint Transfers in Infinite-Dimensional Port-Hamiltonian Systems",
@@ -254,17 +265,6 @@
         "Mauricio Muñoz-Arias"
       ],
       "updated": "2026-11-07"
-    },
-    {
-      "title": "Instantaneous control for stabilization of interacting particle systems: convergence rates and dominant frequencies",
-      "summary": "We study a class of Cucker-Smale-type systems with a binary interaction potential subject to an external control input. We apply an instantaneous rolling horizon control (IRHC) feedback to address two different control problems: full set-point stabilization of a spatial configuration with zero velocity and stabilization of the center of mass at a desired position with zero mean velocity using a single external agent. The IRHC feedback has been shown to preserve the port-Hamiltonian structure of the corresponding open-loop systems. We analyze how the control parameters and the time discretization affect convergence rates and oscillation frequencies and compare the IRHC feedback with the corresponding IDA-PBC feedback obtained by omitting an additional correction term. For the reduced center of mass dynamics, we derive explicit predictions for continuous- and discrete-time spectral decay rates and oscillation frequencies and verify these predictions numerically. For the full nonlinear particle system, the controller comparison is done by numerical experiments.",
-      "url": "http://arxiv.org/abs/2611.09838v1",
-      "authors": [
-        "Daniel Jannik Happ",
-        "Birgit Jacob",
-        "Claudia Totzeck"
-      ],
-      "updated": "2026-11-06"
     }
   ]
 }
