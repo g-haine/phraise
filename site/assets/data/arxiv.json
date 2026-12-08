@@ -1,6 +1,15 @@
 {
-  "generated_at": "2026-12-07T20:47:34Z",
+  "generated_at": "2026-12-08T19:33:11Z",
   "papers": [
+    {
+      "title": "Boundary-controlled irreversible port--Hamiltonian modeling and structure-preserving discretization of tubular reactors",
+      "summary": "This paper presents a boundary-controlled irreversible port-Hamiltonian model and a structure-preserving spatial discretization for a non-isothermal tubular reactor with axial convection, variable-density momentum dynamics, chemical reaction, mass diffusion, heat conduction, and jacket heat transfer. Reaction, diffusion, and heat conduction are described by irreversible port-Hamiltonian channels, whereas convection and momentum are represented by a weighted Eulerian interconnection. The boundary ports recover the axial energy flux and the corresponding entropy flux. A partitioned finite-element method is then formulated in conservative coordinates using a power-preserving change of variables. The semi-discrete model satisfies the Hamiltonian balance and a discrete entropy balance with non-negative entropy production due to reaction, diffusion, heat conduction, and jacket heat transfer. Numerical results for an open tubular reactor are validated against independently computed continuous steady boundary-value solutions and show the transient temperature, composition, and velocity profiles in the very-low-Mach regime. The same discretization is also tested with reciprocal Soret--Dufour coupling, for which the discrete entropy production remains non-negative.",
+      "url": "http://arxiv.org/abs/2611.13421v2",
+      "authors": [
+        "Weijun Zhou"
+      ],
+      "updated": "2026-12-07"
+    },
     {
       "title": "Stochastic-LegONet: Structure-preserving dynamical low-rank uncertainty propagation with reusable neural operator blocks",
       "summary": "We present Stochastic-LegONet, a rank-adaptive, structure-preserving method for time-dependent partial differential equations with random inputs. The equation is assembled from reusable blocks: scalar generators, learned once and then frozen, act through coefficient ports that carry the random input, so that the same generators serve different equations and probability laws without retraining. All blocks advance one low-rank factorization of the weighted ensemble, whose physical and stochastic bases adapt within every block action. Paired enrichment adds the directions that are new in both bases, which one-sided basis updates miss within a splitting substep. Dissipative and Hamiltonian blocks keep the decay or conservation of their generators after recompression, up to explicit tolerances. For Hamiltonian blocks, cotangent enrichment and a minimum-norm skew correction reduce the mismatch between the reduced and Galerkin fields. We prove a first-order finite-horizon error bound that separates the block approximation, closure, mismatch, integration, and recompression errors. On Allen-Cahn, Burgers, and advection-diffusion-reaction problems with up to $60$ random dimensions, two frozen generators give terminal state errors below $0.9\\%$ relative to the full ensemble in the three rollout comparisons, lower terminal errors than Fourier neural operator and DeepONet time-steppers trained for each problem, and speedups of $5.04$-$19.2\\times$. In the Allen-Cahn sample-size study, peak GPU memory is reduced by factors of $4.14$-$6.30$.",
@@ -222,15 +231,6 @@
         "Karl Worthmann",
         "Lars Grüne",
         "Manuel Schaller"
-      ],
-      "updated": "2026-11-10"
-    },
-    {
-      "title": "Boundary-controlled irreversible port--Hamiltonian modeling and structure-preserving discretization of tubular reactors",
-      "summary": "This paper presents a boundary-controlled irreversible port-Hamiltonian model and a structure-preserving spatial discretization for a non-isothermal tubular reactor with axial convection, variable-density momentum dynamics, chemical reaction, mass diffusion, heat conduction, and jacket heat transfer. Reaction, diffusion, and heat conduction are described by irreversible port-Hamiltonian channels, whereas convection and momentum are represented by a weighted Eulerian interconnection. The boundary ports recover the axial energy flux and the corresponding entropy flux. A partitioned finite-element method is then formulated in conservative coordinates using a power-preserving change of variables. The semi-discrete model satisfies the Hamiltonian balance and a discrete entropy balance with non-negative entropy production due to reaction, diffusion, heat conduction, and jacket heat transfer. Numerical results for an open tubular reactor are validated against independently computed continuous steady boundary-value solutions and show the transient temperature, composition, and velocity profiles in the very-low-Mach regime. The same discretization is also tested with reciprocal Soret--Dufour coupling, for which the discrete entropy production remains non-negative.",
-      "url": "http://arxiv.org/abs/2611.13421v1",
-      "authors": [
-        "Weijun Zhou"
       ],
       "updated": "2026-11-10"
     },
