@@ -1,6 +1,17 @@
 {
-  "generated_at": "2026-12-08T19:33:11Z",
+  "generated_at": "2026-12-09T22:28:45Z",
   "papers": [
+    {
+      "title": "Structure- and Stability-Preserving Learning of Port-Hamiltonian Systems",
+      "summary": "This paper investigates the problem of data-driven modeling of port-Hamiltonian systems while preserving their intrinsic Hamiltonian structure and stability properties. We propose a novel neural-network-based port-Hamiltonian modeling technique that relaxes the convexity constraint commonly imposed by neural network-based Hamiltonian approximations, thereby improving the expressiveness and generalization capability of the model. By removing this restriction, the proposed approach enables the use of more general non-convex Hamiltonian representations to enhance modeling flexibility and accuracy. Furthermore, the proposed method incorporates information about stable equilibria into the learning process, allowing the learned model to preserve the stability of multiple isolated equilibria rather than being restricted to a single equilibrium as in conventional methods. Two numerical experiments are conducted to validate the effectiveness of the proposed approach and demonstrate its ability to achieve more accurate structure- and stability-preserving learning of port-Hamiltonian systems compared with a baseline method.",
+      "url": "http://arxiv.org/abs/2604.13297v2",
+      "authors": [
+        "Binh Nguyen",
+        "Nam T. Nguyen",
+        "Truong X. Nghiem"
+      ],
+      "updated": "2026-12-08"
+    },
     {
       "title": "Boundary-controlled irreversible port--Hamiltonian modeling and structure-preserving discretization of tubular reactors",
       "summary": "This paper presents a boundary-controlled irreversible port-Hamiltonian model and a structure-preserving spatial discretization for a non-isothermal tubular reactor with axial convection, variable-density momentum dynamics, chemical reaction, mass diffusion, heat conduction, and jacket heat transfer. Reaction, diffusion, and heat conduction are described by irreversible port-Hamiltonian channels, whereas convection and momentum are represented by a weighted Eulerian interconnection. The boundary ports recover the axial energy flux and the corresponding entropy flux. A partitioned finite-element method is then formulated in conservative coordinates using a power-preserving change of variables. The semi-discrete model satisfies the Hamiltonian balance and a discrete entropy balance with non-negative entropy production due to reaction, diffusion, heat conduction, and jacket heat transfer. Numerical results for an open tubular reactor are validated against independently computed continuous steady boundary-value solutions and show the transient temperature, composition, and velocity profiles in the very-low-Mach regime. The same discretization is also tested with reciprocal Soret--Dufour coupling, for which the discrete entropy production remains non-negative.",
@@ -254,15 +265,6 @@
         "Thribhuvan Rapolu",
         "Luke McLennan",
         "Chandrajit Bajaj"
-      ],
-      "updated": "2026-11-07"
-    },
-    {
-      "title": "Port-Hamiltonian Systems Beyond Joules: A Review of Unexpected Application Domains",
-      "summary": "The port-Hamiltonian framework was built for mechanical and electrical systems, where the Hamiltonian is stored energy and the ports carry power. Over the past fifteen years it has spread to chemistry, cell biology, fusion plasmas, musical instruments, district heating, electricity markets, macroeconomics, predator-prey ecology, optimization algorithms and neural-network training. This review maps that spread. We classify each application by what its Hamiltonian really is: physical energy, a thermodynamic potential such as free energy or exergy, or an abstract storage function with no energetic meaning. The review keeps only sources whose bibliographic record we checked against Crossref. The picture that emerges is a continuum. Where a genuine thermodynamic potential exists, the theory is deep and constructive. Where the energy is borrowed, the framework still pays off through compositional interconnection and dissipation inequalities, but the work is younger and scattered. We close with a set of deliberately speculative research directions, including open port-Hamiltonian models of epidemics, opinion dynamics and supply chains, and learned port-Hamiltonian digital twins for structural health monitoring.",
-      "url": "http://arxiv.org/abs/2611.10695v1",
-      "authors": [
-        "Mauricio Muñoz-Arias"
       ],
       "updated": "2026-11-07"
     }
