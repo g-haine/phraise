@@ -4,9 +4,11 @@ permalink: /authors/walter-julian-gil-gonzalez
 ---
 
 <h3 id="number-posts">There are ... items referenced.</h3>
-<p id='info-authors'>Alternative author names: Walter Julian Gil-Gonzalez, Walter Gil-González, Walter Gil-Gonzale, Walter Gil-Gonzalez, Walter Gil–-González, W. Gil-Gonzalez, Walter Julián Gil Gonzalez, Walter Julián Gil González.</p>
+<p id='info-authors'>Alternative author names: Walter Julian Gil-Gonzalez, Walter Gil-González, Walter Gil-Gonzale, Walter Gil-Gonzalez, Walter Gil–-González, W. Gil-Gonzalez, Walter Julián Gil Gonzalez, Walter Julián Gil González, Walter Gil‐González.</p>
 <hr />
 <ul class="post-list">
+<li><span class='post-meta'>2026 -- Angélica Mercedes Nivia Vargas, Nelson Leonardo Diaz Aldana, Walter Gil‐González, Oscar Danilo Montoya, Carlos R. Baier</span><h3><a class='post-link' href="{{ site.baseurl }}/energy-dependent-gain-scheduling-in-pi-pbc-controlled-pwm-current-source-converters-stability-analysis-and-hil-validation">Energy‐Dependent Gain Scheduling in PI‐PBC Controlled PWM Current‐Source Converters: Stability Analysis and HIL Validation</a></h3></li>
+<li><span class='post-meta'>2026 -- Angélica Mercedes Nivia-Vargas, Oscar Danilo Montoya, Walter Gil-González</span><h3><a class='post-link' href="{{ site.baseurl }}/pi-pbc-control-of-a-pwm-csc-supplying-a-cpl-with-d-q-frame-dynamic-assessment">PI-PBC Control of a PWM-CSC Supplying a CPL with \( d q \)-Frame Dynamic Assessment</a></h3></li>
 <li><span class='post-meta'>2026 -- Jhon-Ronald Terreros-Barreto, Walter Gil-González, Alejandro Garcés-Ruiz, Luis M. Fernández-Ramírez, Pablo Horrillo-Quintero, David Carrasco-González</span><h3><a class='post-link' href="{{ site.baseurl }}/real-time-simulation-of-a-model-predictive-control-for-pwm-vsc">Real-Time Simulation of a Model-Predictive Control for PWM-VSC</a></h3></li>
 <li><span class='post-meta'>2026 -- Kenneth Marín-Silva, Walter Gil-González, Alejandro Garcés-Ruiz</span><h3><a class='post-link' href="{{ site.baseurl }}/passivity-of-discrete-time-port-hamiltonian-systems-for-power-electronic-applications">Passivity of discrete-time port-Hamiltonian systems for power-electronic applications</a></h3></li>
 <li><span class='post-meta'>2026 -- Walter Gil-González, Alejandro Garcés-Ruiz, Oscar Danilo Montoya</span><h3><a class='post-link' href="{{ site.baseurl }}/optimal-load-sharing-in-isolated-dc-microgrids-using-an-adaptive-model-predictive-control">Optimal load-sharing in isolated DC microgrids using an adaptive model predictive control</a></h3></li>

@@ -7,6 +7,7 @@ permalink: /authors/tobias-breiten
 <p id='info-authors'>Alternative author names: Tobias Breiten, T. Breiten.</p>
 <hr />
 <ul class="post-list">
+<li><span class='post-meta'>2027 -- Tobias Breiten, Pia Domschke, Jan Giesselmann, Benjamin Hiller, Attila Karsai, Jens Lang, Volker Mehrmann, Riccardo Morandin, Caren Tischendorf, Tabea Tscherpel</span><h3><a class='post-link' href="{{ site.baseurl }}/a-catalog-of-gas-network-models-pdes-coupling-conditions-and-numerical-schemes">A Catalog of Gas Network Models: PDEs, Coupling Conditions, and Numerical Schemes</a></h3></li>
 <li><span class='post-meta'>2025 -- A. Karsai, T. Breiten, J. Ramme, P. Schulze</span><h3><a class='post-link' href="{{ site.baseurl }}/passivity-encoding-representations-of-nonlinear-systems">Passivity Encoding Representations of Nonlinear Systems</a></h3></li>
 <li><span class='post-meta'>2025 -- Tobias Breiten, Philipp Schulze</span><h3><a class='post-link' href="{{ site.baseurl }}/structure-preserving-linear-quadratic-gaussian-balanced-truncation-for-port-hamiltonian-descriptor-systems">Structure-preserving linear quadratic Gaussian balanced truncation for port-Hamiltonian descriptor systems</a></h3></li>
 <li><span class='post-meta'>2024 -- Tobias Breiten, Dorothea Hinsen, Benjamin Unger</span><h3><a class='post-link' href="{{ site.baseurl }}/toward-a-class-of-port-hamiltonian-systems-with-time-delays">Toward a Class of Port-Hamiltonian Systems With Time-Delays</a></h3></li>

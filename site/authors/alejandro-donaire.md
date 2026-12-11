@@ -7,6 +7,7 @@ permalink: /authors/alejandro-donaire
 <p id='info-authors'>Alternative author names: Alejandro Donaire, Alejando Donaire, A. Donaire.</p>
 <hr />
 <ul class="post-list">
+<li><span class='post-meta'>2026 -- Thomas O'Brien, Joel Ferguson, Alejandro Donaire</span><h3><a class='post-link' href="{{ site.baseurl }}/orbital-stabilization-of-hybrid-mechanical-systems-a-port-hamiltonian-approach">Orbital Stabilization of Hybrid Mechanical Systems—A Port‐Hamiltonian Approach</a></h3></li>
 <li><span class='post-meta'>2025 -- Thomas O’Brien, Joel Ferguson, Alejandro Donaire</span><h3><a class='post-link' href="{{ site.baseurl }}/a-port-hamiltonian-formulation-of-mechanical-systems-with-switching-contact-constraints">A port-Hamiltonian formulation of mechanical systems with switching contact constraints</a></h3></li>
 <li><span class='post-meta'>2025 -- Jose Guadalupe Romero, Alejandro Donaire, Emmanuel Nuño, David Navarro-Alarcon</span><h3><a class='post-link' href="{{ site.baseurl }}/robust-consensus-of-a-class-of-perturbed-port-hamiltonian-systems-with-time-delays">Robust Consensus of a Class of Perturbed Port-Hamiltonian Systems With Time Delays</a></h3></li>
 <li><span class='post-meta'>2022 -- Pierluigi Arpenti, Alejandro Donaire, Fabio Ruggiero, Vincenzo Lippiello</span><h3><a class='post-link' href="{{ site.baseurl }}/uniform-global-exponential-stabilizing-passivity-based-tracking-controller-applied-to-planar-biped-robots">Uniform Global Exponential Stabilizing Passivity-Based Tracking Controller Applied to Planar Biped Robots</a></h3></li>

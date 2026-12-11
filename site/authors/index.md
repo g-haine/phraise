@@ -3,7 +3,7 @@ title: Authors
 permalink: /authors/
 ---
 
-<h3>There are 2711 authors referenced.</h3>
+<h3>There are 2806 authors referenced.</h3>
 <p id='info-authors'>For <a href='{{ site.baseurl }}/about/#handling-authors-names'>simplicity</a>, the authors are sorted using the last word of their name.<br />For example, <i>Arjan van der Schaft</i> appears under the letter <strong>S</strong>, and <i>Yann Le Gorrec</i> under the letter <strong>G</strong>.</p>
 <p>You may want to look at <a href='{{ site.baseurl }}/assets/data/bibreview/author_mappings.json'>the array managing name variations</a> (a JSON file) for verification/correction.</p>
 <hr />
@@ -24,6 +24,7 @@ permalink: /authors/
 <a href='{{ site.baseurl }}/authors/tadjeddine-ali-abderrazak'>Tadjeddine Ali Abderrazak</a>
 <a href='{{ site.baseurl }}/authors/muratkhan-abdirash'>Muratkhan Abdirash</a>
 <a href='{{ site.baseurl }}/authors/babak-abdolmaleki'>Babak Abdolmaleki</a>
+<a href='{{ site.baseurl }}/authors/muhammed-n-abdurrauf'>Muhammed N. Abdurrauf</a>
 <a href='{{ site.baseurl }}/authors/a-aboubou'>A. Aboubou</a>
 <a href='{{ site.baseurl }}/authors/diego-montoya-acevedo'>Diego Montoya Acevedo</a>
 <a href='{{ site.baseurl }}/authors/mohammed-elarbi-achhab'>Mohammed Elarbi Achhab</a>
@@ -45,6 +46,7 @@ permalink: /authors/
 <a href='{{ site.baseurl }}/authors/hyo-sung-ahn'>Hyo-Sung Ahn</a>
 <a href='{{ site.baseurl }}/authors/jian-ai'>Jian Ai</a>
 <a href='{{ site.baseurl }}/authors/weiwei-ai'>Weiwei Ai</a>
+<a href='{{ site.baseurl }}/authors/bernhard-aigner'>Bernhard Aigner</a>
 <a href='{{ site.baseurl }}/authors/wei-airong'>Wei Airong</a>
 <a href='{{ site.baseurl }}/authors/m-ait-ahmed'>M. Ait-Ahmed</a>
 <a href='{{ site.baseurl }}/authors/ahmad-akbari'>Ahmad Akbari</a>
@@ -57,8 +59,11 @@ permalink: /authors/
 <a href='{{ site.baseurl }}/authors/aya-alawieh'>Aya Alawieh</a>
 <a href='{{ site.baseurl }}/authors/daniel-alazard'>Daniel Alazard</a>
 <a href='{{ site.baseurl }}/authors/victor-alcaraz-gonzalez'>Victor Alcaraz-Gonzalez</a>
+<a href='{{ site.baseurl }}/authors/nelson-leonardo-diaz-aldana'>Nelson Leonardo Diaz Aldana</a>
 <a href='{{ site.baseurl }}/authors/rodrigo-aldana-lopez'>Rodrigo Aldana-López</a>
+<a href='{{ site.baseurl }}/authors/hamad-alduaij'>Hamad Alduaij</a>
 <a href='{{ site.baseurl }}/authors/antonio-t-alexandridis'>Antonio T. Alexandridis</a>
+<a href='{{ site.baseurl }}/authors/theodosis-a-alexandridis'>Theodosis A. Alexandridis</a>
 <a href='{{ site.baseurl }}/authors/mohammed-alkrunz'>Mohammed Alkrunz</a>
 <a href='{{ site.baseurl }}/authors/a-allag'>A. Allag</a>
 <a href='{{ site.baseurl }}/authors/frank-allgower'>Frank Allgöwer</a>
@@ -153,6 +158,7 @@ permalink: /authors/
 <a href='{{ site.baseurl }}/authors/lotfi-baghli'>Lotfi Baghli</a>
 <a href='{{ site.baseurl }}/authors/milad-bahrami-fard'>Milad Bahrami-Fard</a>
 <a href='{{ site.baseurl }}/authors/jianjun-bai'>Jianjun Bai</a>
+<a href='{{ site.baseurl }}/authors/jing-bai'>Jing Bai</a>
 <a href='{{ site.baseurl }}/authors/xiaoshan-bai'>Xiaoshan Bai</a>
 <a href='{{ site.baseurl }}/authors/carlos-r-baier'>Carlos R. Baier</a>
 <a href='{{ site.baseurl }}/authors/chandrajit-bajaj'>Chandrajit Bajaj</a>
@@ -228,6 +234,7 @@ permalink: /authors/
 <a href='{{ site.baseurl }}/authors/monika-bhagwat'>Monika Bhagwat</a>
 <a href='{{ site.baseurl }}/authors/siddharth-kiranbhai-bhanderi'>Siddharth Kiranbhai Bhanderi</a>
 <a href='{{ site.baseurl }}/authors/kirtan-bhatt'>Kirtan Bhatt</a>
+<a href='{{ site.baseurl }}/authors/sudhir-bhil'>Sudhir Bhil</a>
 <a href='{{ site.baseurl }}/authors/s-bhuvaneswari'>S Bhuvaneswari</a>
 <a href='{{ site.baseurl }}/authors/ran-bi'>Ran Bi</a>
 <a href='{{ site.baseurl }}/authors/davide-bicego'>Davide Bicego</a>
@@ -267,6 +274,7 @@ permalink: /authors/
 <a href='{{ site.baseurl }}/authors/mohsen-bozorgmehrian'>Mohsen Bozorgmehrian</a>
 <a href='{{ site.baseurl }}/authors/chris-p-bradley'>Chris P. Bradley</a>
 <a href='{{ site.baseurl }}/authors/ammar-touati-brahim'>Ammar Touati Brahim</a>
+<a href='{{ site.baseurl }}/authors/brahim-brahmi'>Brahim Brahmi</a>
 <a href='{{ site.baseurl }}/authors/edward-branford'>Edward Branford</a>
 <a href='{{ site.baseurl }}/authors/alexander-brauchler'>Alexander Brauchler</a>
 <a href='{{ site.baseurl }}/authors/manuel-bravo-lopez'>Manuel Bravo-López</a>
@@ -314,6 +322,8 @@ permalink: /authors/
 <a href='{{ site.baseurl }}/authors/shijian-cang'>Shijian Cang</a>
 <a href='{{ site.baseurl }}/authors/gui-zhou-cao'>Gui‐Zhou Cao</a>
 <a href='{{ site.baseurl }}/authors/ming-cao'>Ming Cao</a>
+<a href='{{ site.baseurl }}/authors/shuai-cao'>Shuai Cao</a>
+<a href='{{ site.baseurl }}/authors/yang-cao'>Yang Cao</a>
 <a href='{{ site.baseurl }}/authors/zhaojin-cao'>Zhaojin Cao</a>
 <a href='{{ site.baseurl }}/authors/zhong-cao'>Zhong Cao</a>
 <a href='{{ site.baseurl }}/authors/elisa-capello'>Elisa Capello</a>
@@ -325,6 +335,7 @@ permalink: /authors/
 <a href='{{ site.baseurl }}/authors/raffaella-carloni'>Raffaella Carloni</a>
 <a href='{{ site.baseurl }}/authors/david-carrasco-gonzalez'>David Carrasco-González</a>
 <a href='{{ site.baseurl }}/authors/arnau-garriga-casanovas'>Arnau Garriga Casanovas</a>
+<a href='{{ site.baseurl }}/authors/lucas-casaril'>Lucas Casaril</a>
 <a href='{{ site.baseurl }}/authors/sven-caspart'>Sven Caspart</a>
 <a href='{{ site.baseurl }}/authors/rosa-castane-selga'>Rosa Castañé-Selga</a>
 <a href='{{ site.baseurl }}/authors/carlos-e-castaneda'>Carlos E. Castañeda</a>
@@ -338,6 +349,7 @@ permalink: /authors/
 <a href='{{ site.baseurl }}/authors/solene-houria-chaabna'>Solene Houria Chaabna</a>
 <a href='{{ site.baseurl }}/authors/juliette-chabassier'>Juliette Chabassier</a>
 <a href='{{ site.baseurl }}/authors/jingxuan-chai'>Jingxuan Chai</a>
+<a href='{{ site.baseurl }}/authors/ekkachai-chaidee'>Ekkachai Chaidee</a>
 <a href='{{ site.baseurl }}/authors/carmen-chan-zheng'>Carmen Chan-Zheng</a>
 <a href='{{ site.baseurl }}/authors/dong-eui-chang'>Dong Eui Chang</a>
 <a href='{{ site.baseurl }}/authors/hu-chao'>Hu Chao</a>
@@ -353,6 +365,7 @@ permalink: /authors/
 <a href='{{ site.baseurl }}/authors/haonan-chen'>Haonan Chen</a>
 <a href='{{ site.baseurl }}/authors/jiali-chen'>Jiali Chen</a>
 <a href='{{ site.baseurl }}/authors/jian-chen'>Jian Chen</a>
+<a href='{{ site.baseurl }}/authors/jin-chen'>Jin Chen</a>
 <a href='{{ site.baseurl }}/authors/liangming-chen'>Liangming Chen</a>
 <a href='{{ site.baseurl }}/authors/ling-chen'>Ling Chen</a>
 <a href='{{ site.baseurl }}/authors/long-chen'>Long Chen</a>
@@ -427,6 +440,7 @@ permalink: /authors/
 <a href='{{ site.baseurl }}/authors/h-cormerais'>H. Cormerais</a>
 <a href='{{ site.baseurl }}/authors/cecilia-cornejo'>Cecilia Cornejo</a>
 <a href='{{ site.baseurl }}/authors/domingo-cortes'>Domingo Cortes</a>
+<a href='{{ site.baseurl }}/authors/mickael-cotonnec'>Mickael Cotonnec</a>
 <a href='{{ site.baseurl }}/authors/francoise-couenne'>Françoise Couenne</a>
 <a href='{{ site.baseurl }}/authors/theodore-james-courant'>Theodore James Courant</a>
 <a href='{{ site.baseurl }}/authors/florian-courteville'>Florian Courteville</a>
@@ -447,7 +461,9 @@ permalink: /authors/
 <a href='{{ site.baseurl }}/authors/raffaele-d-ambrosio'>Raffaele D’Ambrosio</a>
 <a href='{{ site.baseurl }}/authors/salvatore-d-arco'>Salvatore D’Arco</a>
 <a href='{{ site.baseurl }}/authors/hong-liang-dai'>Hong-Liang Dai</a>
+<a href='{{ site.baseurl }}/authors/linzhang-dai'>Linzhang Dai</a>
 <a href='{{ site.baseurl }}/authors/ping-dai'>Ping Dai</a>
+<a href='{{ site.baseurl }}/authors/qi-dai'>Qi Dai</a>
 <a href='{{ site.baseurl }}/authors/siyuan-dai'>Siyuan Dai</a>
 <a href='{{ site.baseurl }}/authors/morten-dalsmo'>Morten Dalsmo</a>
 <a href='{{ site.baseurl }}/authors/mohammed-danish'>Mohammed Danish</a>
@@ -467,6 +483,7 @@ permalink: /authors/
 <a href='{{ site.baseurl }}/authors/shaan-a-desai'>Shaan A. Desai</a>
 <a href='{{ site.baseurl }}/authors/u-desideri'>U. Desideri</a>
 <a href='{{ site.baseurl }}/authors/joachim-deutscher'>Joachim Deutscher</a>
+<a href='{{ site.baseurl }}/authors/shajjad-dewan'>Shajjad Dewan</a>
 <a href='{{ site.baseurl }}/authors/biswadip-dey'>Biswadip Dey</a>
 <a href='{{ site.baseurl }}/authors/sukhwinder-singh-dhillon'>Sukhwinder Singh Dhillon</a>
 <a href='{{ site.baseurl }}/authors/michael-di-loreto'>Michael Di-Loreto</a>
@@ -496,12 +513,15 @@ permalink: /authors/
 <a href='{{ site.baseurl }}/authors/onur-tanil-doganay'>Onur Tanil Doganay</a>
 <a href='{{ site.baseurl }}/authors/uday-dolas'>Uday Dolas</a>
 <a href='{{ site.baseurl }}/authors/juan-dominguez'>Juan Dominguez</a>
+<a href='{{ site.baseurl }}/authors/pia-domschke'>Pia Domschke</a>
 <a href='{{ site.baseurl }}/authors/alejandro-donaire'>Alejandro Donaire</a>
 <a href='{{ site.baseurl }}/authors/simone-di-donato'>Simone Di Donato</a>
 <a href='{{ site.baseurl }}/authors/rik-w-de-doncker'>Rik W. De Doncker</a>
+<a href='{{ site.baseurl }}/authors/jiuxiang-dong'>Jiuxiang Dong</a>
 <a href='{{ site.baseurl }}/authors/lu-dong'>Lu Dong</a>
 <a href='{{ site.baseurl }}/authors/shuonan-dong'>Shuonan Dong</a>
 <a href='{{ site.baseurl }}/authors/ting-ting-dong'>Ting Ting Dong</a>
+<a href='{{ site.baseurl }}/authors/xinghui-dong'>Xinghui Dong</a>
 <a href='{{ site.baseurl }}/authors/yujie-dong'>Yujie Dong</a>
 <a href='{{ site.baseurl }}/authors/zejiao-dong'>Zejiao Dong</a>
 <a href='{{ site.baseurl }}/authors/zhao-yang-dong'>Zhao Yang Dong</a>
@@ -528,6 +548,7 @@ permalink: /authors/
 <a href='{{ site.baseurl }}/authors/vincent-duindam'>Vincent Duindam</a>
 <a href='{{ site.baseurl }}/authors/thai-duong'>Thai Duong</a>
 <a href='{{ site.baseurl }}/authors/manuel-dupuis'>Manuel Dupuis</a>
+<a href='{{ site.baseurl }}/authors/j-e-duran-delfin'>J.E. Durán-Delfín</a>
 <a href='{{ site.baseurl }}/authors/julius-durmann'>Julius Durmann</a>
 <a href='{{ site.baseurl }}/authors/romanus-dyczij-edlinger'>Romanus Dyczij-Edlinger</a>
 <a href='{{ site.baseurl }}/authors/nguyen-tien-dzung'>Nguyen Tien Dzung</a>
@@ -583,6 +604,7 @@ permalink: /authors/
 <a href='{{ site.baseurl }}/authors/jean-michel-w-fahmi'>Jean-Michel W. Fahmi</a>
 <a href='{{ site.baseurl }}/authors/antoine-falaize'>Antoine Falaize</a>
 <a href='{{ site.baseurl }}/authors/bo-fan'>Bo Fan</a>
+<a href='{{ site.baseurl }}/authors/chuchu-fan'>Chuchu Fan</a>
 <a href='{{ site.baseurl }}/authors/shengzhe-fan'>Shengzhe Fan</a>
 <a href='{{ site.baseurl }}/authors/xinming-fan'>Xinming Fan</a>
 <a href='{{ site.baseurl }}/authors/yeman-fan'>Yeman Fan</a>
@@ -680,6 +702,7 @@ permalink: /authors/
 <a href='{{ site.baseurl }}/authors/lu-gao'>Lu Gao</a>
 <a href='{{ site.baseurl }}/authors/qian-gao'>Qian Gao</a>
 <a href='{{ site.baseurl }}/authors/qiang-gao'>Qiang Gao</a>
+<a href='{{ site.baseurl }}/authors/shengwei-gao'>Shengwei Gao</a>
 <a href='{{ site.baseurl }}/authors/xiang-gao'>Xiang Gao</a>
 <a href='{{ site.baseurl }}/authors/xinci-gao'>Xinci Gao</a>
 <a href='{{ site.baseurl }}/authors/xunkai-gao'>Xunkai Gao</a>
@@ -693,6 +716,7 @@ permalink: /authors/
 <a href='{{ site.baseurl }}/authors/idoia-cortes-garcia'>Idoia Cortes Garcia</a>
 <a href='{{ site.baseurl }}/authors/maria-aracelia-alcorta-garcia'>Maria Aracelia Alcorta Garcia</a>
 <a href='{{ site.baseurl }}/authors/y-garcia'>Y. Garcia</a>
+<a href='{{ site.baseurl }}/authors/c-d-garcia-beltran'>C.D. García-Beltrán</a>
 <a href='{{ site.baseurl }}/authors/eloisa-garcia-canseco'>Eloísa García-Canseco</a>
 <a href='{{ site.baseurl }}/authors/j-paulo-garcia-sandoval'>J. Paulo García-Sandoval</a>
 <a href='{{ site.baseurl }}/authors/camilo-garcia-tenorio'>Camilo Garcia-Tenorio</a>
@@ -720,6 +744,7 @@ permalink: /authors/
 <a href='{{ site.baseurl }}/authors/b-gharesifard'>B. Gharesifard</a>
 <a href='{{ site.baseurl }}/authors/a-gheibi'>A. Gheibi</a>
 <a href='{{ site.baseurl }}/authors/a-r-ghiasi'>A. R. Ghiasi</a>
+<a href='{{ site.baseurl }}/authors/jawhar-ghommam'>Jawhar Ghommam</a>
 <a href='{{ site.baseurl }}/authors/aritra-ghosh'>Aritra Ghosh</a>
 <a href='{{ site.baseurl }}/authors/jules-gibart'>Jules Gibart</a>
 <a href='{{ site.baseurl }}/authors/frederik-gielnik'>Frederik Gielnik</a>
@@ -737,6 +762,7 @@ permalink: /authors/
 <a href='{{ site.baseurl }}/authors/jochen-gluck'>Jochen Glück</a>
 <a href='{{ site.baseurl }}/authors/isuru-s-godage'>Isuru S. Godage</a>
 <a href='{{ site.baseurl }}/authors/emmanuel-godoy'>Emmanuel Godoy</a>
+<a href='{{ site.baseurl }}/authors/luiz-carlos-goes'>Luiz Carlos Góes</a>
 <a href='{{ site.baseurl }}/authors/p-goldsmith'>P. Goldsmith</a>
 <a href='{{ site.baseurl }}/authors/goran-golo'>Goran Golo</a>
 <a href='{{ site.baseurl }}/authors/ihor-golovach'>Ihor Golovach</a>
@@ -806,6 +832,7 @@ permalink: /authors/
 <a href='{{ site.baseurl }}/authors/xufa-guo'>XuFa Guo</a>
 <a href='{{ site.baseurl }}/authors/ya-kun-guo'>Ya-Kun Guo</a>
 <a href='{{ site.baseurl }}/authors/yan-nan-guo'>Yan-Nan Guo</a>
+<a href='{{ site.baseurl }}/authors/yue-guo'>Yue Guo</a>
 <a href='{{ site.baseurl }}/authors/yunfei-guo'>Yunfei Guo</a>
 <a href='{{ site.baseurl }}/authors/yuqian-guo'>Yuqian Guo</a>
 <a href='{{ site.baseurl }}/authors/sriram-karthik-gurumurthy'>Sriram Karthik Gurumurthy</a>
@@ -816,6 +843,7 @@ permalink: /authors/
 <a href='{{ site.baseurl }}/authors/hoang-ngoc-ha'>Hoang Ngoc Ha</a>
 <a href='{{ site.baseurl }}/authors/bernard-haasdonk'>Bernard Haasdonk</a>
 <a href='{{ site.baseurl }}/authors/oliver-habrich'>Oliver Habrich</a>
+<a href='{{ site.baseurl }}/authors/christoph-m-hackl'>Christoph M. Hackl</a>
 <a href='{{ site.baseurl }}/authors/nahla-khraief-haddad'>Nahla Khraief Haddad</a>
 <a href='{{ site.baseurl }}/authors/wassim-m-haddad'>Wassim M. Haddad</a>
 <a href='{{ site.baseurl }}/authors/sillas-hadjiloucas'>Sillas Hadjiloucas</a>
@@ -862,6 +890,7 @@ permalink: /authors/
 <a href='{{ site.baseurl }}/authors/zhengyou-he'>Zhengyou He</a>
 <a href='{{ site.baseurl }}/authors/zhifeng-he'>Zhifeng He</a>
 <a href='{{ site.baseurl }}/authors/zhihao-he'>Zhihao He</a>
+<a href='{{ site.baseurl }}/authors/zhongze-he'>Zhongze He</a>
 <a href='{{ site.baseurl }}/authors/p-heer'>P. Heer</a>
 <a href='{{ site.baseurl }}/authors/hanif-heidari'>Hanif Heidari</a>
 <a href='{{ site.baseurl }}/authors/l-van-der-heijden'>L. van der Heijden</a>
@@ -884,6 +913,7 @@ permalink: /authors/
 <a href='{{ site.baseurl }}/authors/hamiani-hichem'>Hamiani Hichem</a>
 <a href='{{ site.baseurl }}/authors/takashi-hikihara'>Takashi Hikihara</a>
 <a href='{{ site.baseurl }}/authors/moritz-hille'>Moritz Hille</a>
+<a href='{{ site.baseurl }}/authors/benjamin-hiller'>Benjamin Hiller</a>
 <a href='{{ site.baseurl }}/authors/christian-himpe'>Christian Himpe</a>
 <a href='{{ site.baseurl }}/authors/dorothea-hinsen'>Dorothea Hinsen</a>
 <a href='{{ site.baseurl }}/authors/hayato-hirai'>Hayato Hirai</a>
@@ -953,6 +983,7 @@ permalink: /authors/
 <a href='{{ site.baseurl }}/authors/jukka-pekka-humaloja'>Jukka-Pekka Humaloja</a>
 <a href='{{ site.baseurl }}/authors/peter-j-hunter'>Peter J. Hunter</a>
 <a href='{{ site.baseurl }}/authors/benyan-huo'>Benyan Huo</a>
+<a href='{{ site.baseurl }}/authors/minxin-huo'>Minxin Huo</a>
 <a href='{{ site.baseurl }}/authors/yiting-huo'>Yiting Huo</a>
 <a href='{{ site.baseurl }}/authors/maida-cohodar-husic'>Maida Cohodar Husic</a>
 <a href='{{ site.baseurl }}/authors/mohd-azlan-bin-hussain'>Mohd Azlan Bin Hussain</a>
@@ -1029,6 +1060,7 @@ permalink: /authors/
 <a href='{{ site.baseurl }}/authors/ping-jiang'>Ping Jiang</a>
 <a href='{{ site.baseurl }}/authors/yaolin-jiang'>Yaolin Jiang</a>
 <a href='{{ site.baseurl }}/authors/yumeng-jiang'>Yumeng Jiang</a>
+<a href='{{ site.baseurl }}/authors/zimin-jiang'>Zimin Jiang</a>
 <a href='{{ site.baseurl }}/authors/liucheng-jiao'>Liucheng Jiao</a>
 <a href='{{ site.baseurl }}/authors/ran-jiao'>Ran Jiao</a>
 <a href='{{ site.baseurl }}/authors/fernando-jimenez'>Fernando Jiménez</a>
@@ -1093,6 +1125,7 @@ permalink: /authors/
 <a href='{{ site.baseurl }}/authors/t-keviczky'>T. Keviczky</a>
 <a href='{{ site.baseurl }}/authors/shubhangi-khade'>Shubhangi Khade</a>
 <a href='{{ site.baseurl }}/authors/s-ahmad-khalilpour'>S. Ahmad Khalilpour</a>
+<a href='{{ site.baseurl }}/authors/wanchai-khamsen'>Wanchai Khamsen</a>
 <a href='{{ site.baseurl }}/authors/mohammed-ali-khan'>Mohammed Ali Khan</a>
 <a href='{{ site.baseurl }}/authors/naveed-ahmad-khan'>Naveed Ahmad Khan</a>
 <a href='{{ site.baseurl }}/authors/kittikorn-khanklaeo'>Kittikorn Khanklaeo</a>
@@ -1127,6 +1160,7 @@ permalink: /authors/
 <a href='{{ site.baseurl }}/authors/atsuhiro-kondo'>Atsuhiro Kondo</a>
 <a href='{{ site.baseurl }}/authors/le-kong'>Le Kong</a>
 <a href='{{ site.baseurl }}/authors/shuaishuai-kong'>Shuaishuai Kong</a>
+<a href='{{ site.baseurl }}/authors/george-c-konstantopoulos'>George C. Konstantopoulos</a>
 <a href='{{ site.baseurl }}/authors/johan-koopman'>Johan Koopman</a>
 <a href='{{ site.baseurl }}/authors/sahar-sadeghi-kordkheili'>Sahar Sadeghi Kordkheili</a>
 <a href='{{ site.baseurl }}/authors/anton-korniienko'>Anton Korniienko</a>
@@ -1149,6 +1183,8 @@ permalink: /authors/
 <a href='{{ site.baseurl }}/authors/poom-kumam'>Poom Kumam</a>
 <a href='{{ site.baseurl }}/authors/lalitesh-kumar'>Lalitesh Kumar</a>
 <a href='{{ site.baseurl }}/authors/nishant-kumar'>Nishant Kumar</a>
+<a href='{{ site.baseurl }}/authors/sunny-kumar'>Sunny Kumar</a>
+<a href='{{ site.baseurl }}/authors/sushil-kumar'>Sushil Kumar</a>
 <a href='{{ site.baseurl }}/authors/peter-kunkel'>Peter Kunkel</a>
 <a href='{{ site.baseurl }}/authors/t-kunkel'>T Kunkel</a>
 <a href='{{ site.baseurl }}/authors/julian-kunze'>Julian Kunze</a>
@@ -1165,6 +1201,8 @@ permalink: /authors/
 </div>
 ## L
 <div class='grid'>
+<a href='{{ site.baseurl }}/authors/chao-chao-li'>Chao-Chao LI</a>
+<a href='{{ site.baseurl }}/authors/yang-li'>Yang LI</a>
 <a href='{{ site.baseurl }}/authors/mohamed-laabissi'>Mohamed Laabissi</a>
 <a href='{{ site.baseurl }}/authors/hafida-laasri'>Hafida Laasri</a>
 <a href='{{ site.baseurl }}/authors/jinmu-lai'>Jinmu Lai</a>
@@ -1174,6 +1212,7 @@ permalink: /authors/
 <a href='{{ site.baseurl }}/authors/qixun-lan'>Qixun Lan</a>
 <a href='{{ site.baseurl }}/authors/manuel-lanchares'>Manuel Lanchares</a>
 <a href='{{ site.baseurl }}/authors/bruno-lang'>Bruno Lang</a>
+<a href='{{ site.baseurl }}/authors/jens-lang'>Jens Lang</a>
 <a href='{{ site.baseurl }}/authors/martin-birkelund-larsen'>Martin Birkelund Larsen</a>
 <a href='{{ site.baseurl }}/authors/sylvain-lassarre'>Sylvain Lassarre</a>
 <a href='{{ site.baseurl }}/authors/zsolt-lattmann'>Zsolt Lattmann</a>
@@ -1217,9 +1256,11 @@ permalink: /authors/
 <a href='{{ site.baseurl }}/authors/hailong-li'>Hailong Li</a>
 <a href='{{ site.baseurl }}/authors/hanfeng-li'>Hanfeng Li</a>
 <a href='{{ site.baseurl }}/authors/haochen-li'>Haochen Li</a>
+<a href='{{ site.baseurl }}/authors/haoran-li'>Haoran Li</a>
 <a href='{{ site.baseurl }}/authors/haoyu-li'>Haoyu Li</a>
 <a href='{{ site.baseurl }}/authors/hong-li'>Hong Li</a>
 <a href='{{ site.baseurl }}/authors/hongjie-li'>Hongjie Li</a>
+<a href='{{ site.baseurl }}/authors/hua-de-li'>Hua-De Li</a>
 <a href='{{ site.baseurl }}/authors/huanhuan-li'>Huanhuan Li</a>
 <a href='{{ site.baseurl }}/authors/hui-guang-li'>Hui Guang Li</a>
 <a href='{{ site.baseurl }}/authors/hui-li'>Hui Li</a>
@@ -1233,6 +1274,7 @@ permalink: /authors/
 <a href='{{ site.baseurl }}/authors/junyi-li'>Junyi Li</a>
 <a href='{{ site.baseurl }}/authors/ke-li'>Ke Li</a>
 <a href='{{ site.baseurl }}/authors/lei-li'>Lei Li</a>
+<a href='{{ site.baseurl }}/authors/luchang-li'>Luchang Li</a>
 <a href='{{ site.baseurl }}/authors/maoqing-li'>Maoqing Li</a>
 <a href='{{ site.baseurl }}/authors/ming-li'>Ming Li</a>
 <a href='{{ site.baseurl }}/authors/ningbo-li'>Ningbo Li</a>
@@ -1244,11 +1286,13 @@ permalink: /authors/
 <a href='{{ site.baseurl }}/authors/qiang-li'>Qiang Li</a>
 <a href='{{ site.baseurl }}/authors/qingkui-li'>Qingkui Li</a>
 <a href='{{ site.baseurl }}/authors/qiuming-li'>Qiuming Li</a>
+<a href='{{ site.baseurl }}/authors/rentai-li'>Rentai Li</a>
 <a href='{{ site.baseurl }}/authors/shengquan-li'>Shengquan Li</a>
 <a href='{{ site.baseurl }}/authors/shihua-li'>Shihua Li</a>
 <a href='{{ site.baseurl }}/authors/w-li'>W Li</a>
 <a href='{{ site.baseurl }}/authors/wanting-li'>Wanting Li</a>
 <a href='{{ site.baseurl }}/authors/wei-li'>Wei Li</a>
+<a href='{{ site.baseurl }}/authors/weibo-li'>Weibo Li</a>
 <a href='{{ site.baseurl }}/authors/wentian-li'>Wentian Li</a>
 <a href='{{ site.baseurl }}/authors/xiang-li'>Xiang Li</a>
 <a href='{{ site.baseurl }}/authors/xianling-li'>Xianling Li</a>
@@ -1281,6 +1325,7 @@ permalink: /authors/
 <a href='{{ site.baseurl }}/authors/bjorn-liljegren-sailer'>Björn Liljegren-Sailer</a>
 <a href='{{ site.baseurl }}/authors/chee-peng-lim'>Chee Peng Lim</a>
 <a href='{{ site.baseurl }}/authors/chang-lin'>Chang Lin</a>
+<a href='{{ site.baseurl }}/authors/fangye-lin'>Fangye Lin</a>
 <a href='{{ site.baseurl }}/authors/gang-lin'>Gang Lin</a>
 <a href='{{ site.baseurl }}/authors/hai-lin'>Hai Lin</a>
 <a href='{{ site.baseurl }}/authors/jianping-lin'>Jianping Lin</a>
@@ -1301,6 +1346,7 @@ permalink: /authors/
 <a href='{{ site.baseurl }}/authors/chengzhe-liu'>Chengzhe Liu</a>
 <a href='{{ site.baseurl }}/authors/cungen-liu'>Cungen Liu</a>
 <a href='{{ site.baseurl }}/authors/dan-liu'>Dan Liu</a>
+<a href='{{ site.baseurl }}/authors/di-liu'>Di Liu</a>
 <a href='{{ site.baseurl }}/authors/dikai-liu'>Dikai Liu</a>
 <a href='{{ site.baseurl }}/authors/dongmei-liu'>Dongmei Liu</a>
 <a href='{{ site.baseurl }}/authors/dongqing-liu'>Dongqing Liu</a>
@@ -1336,6 +1382,7 @@ permalink: /authors/
 <a href='{{ site.baseurl }}/authors/xiaoping-liu'>Xiaoping Liu</a>
 <a href='{{ site.baseurl }}/authors/xinggui-liu'>Xinggui Liu</a>
 <a href='{{ site.baseurl }}/authors/xudong-liu'>Xudong Liu</a>
+<a href='{{ site.baseurl }}/authors/xueli-liu'>Xueli Liu</a>
 <a href='{{ site.baseurl }}/authors/yanchao-liu'>Yanchao Liu</a>
 <a href='{{ site.baseurl }}/authors/yanhong-liu'>Yanhong Liu</a>
 <a href='{{ site.baseurl }}/authors/yanling-liu'>Yanling Liu</a>
@@ -1378,6 +1425,8 @@ permalink: /authors/
 <a href='{{ site.baseurl }}/authors/c-lungoci'>C. Lungoci</a>
 <a href='{{ site.baseurl }}/authors/enbo-luo'>Enbo Luo</a>
 <a href='{{ site.baseurl }}/authors/guangzhao-luo'>Guangzhao Luo</a>
+<a href='{{ site.baseurl }}/authors/hao-luo'>Hao Luo</a>
+<a href='{{ site.baseurl }}/authors/jinshan-luo'>Jinshan Luo</a>
 <a href='{{ site.baseurl }}/authors/xiaoyuan-luo'>Xiaoyuan Luo</a>
 <a href='{{ site.baseurl }}/authors/zhi-wei-luo'>Zhi-wei Luo</a>
 <a href='{{ site.baseurl }}/authors/ciprian-lupu'>Ciprian Lupu</a>
@@ -1437,6 +1486,7 @@ permalink: /authors/
 <a href='{{ site.baseurl }}/authors/alberto-mameli'>Alberto Mameli</a>
 <a href='{{ site.baseurl }}/authors/mir-mamunuzzaman'>Mir Mamunuzzaman</a>
 <a href='{{ site.baseurl }}/authors/mauro-mancini'>Mauro Mancini</a>
+<a href='{{ site.baseurl }}/authors/aakanksha-mane'>Aakanksha Mane</a>
 <a href='{{ site.baseurl }}/authors/s-manimala'>S Manimala</a>
 <a href='{{ site.baseurl }}/authors/narayan-suresh-manjarekar'>Narayan Suresh Manjarekar</a>
 <a href='{{ site.baseurl }}/authors/rutvika-manohar'>Rutvika Manohar</a>
@@ -1444,6 +1494,7 @@ permalink: /authors/
 <a href='{{ site.baseurl }}/authors/r-j-mantz'>R. J. Mantz</a>
 <a href='{{ site.baseurl }}/authors/yongtao-mao'>Yongtao Mao</a>
 <a href='{{ site.baseurl }}/authors/zhaoyong-mao'>Zhaoyong Mao</a>
+<a href='{{ site.baseurl }}/authors/abderraouf-maoudj'>Abderraouf Maoudj</a>
 <a href='{{ site.baseurl }}/authors/nicole-marheineke'>Nicole Marheineke</a>
 <a href='{{ site.baseurl }}/authors/kenneth-marin-silva'>Kenneth Marín-Silva</a>
 <a href='{{ site.baseurl }}/authors/francisco-m-marquez'>Francisco M. Marquez</a>
@@ -1451,6 +1502,7 @@ permalink: /authors/
 <a href='{{ site.baseurl }}/authors/jerrold-e-marsden'>Jerrold E. Marsden</a>
 <a href='{{ site.baseurl }}/authors/christian-martens'>Christian Martens</a>
 <a href='{{ site.baseurl }}/authors/jean-philippe-martin'>Jean-Philippe Martin</a>
+<a href='{{ site.baseurl }}/authors/fredy-martinez'>Fredy Martínez</a>
 <a href='{{ site.baseurl }}/authors/juan-c-martinez'>Juan C. Martinez</a>
 <a href='{{ site.baseurl }}/authors/sonia-martinez'>Sonia Martínez</a>
 <a href='{{ site.baseurl }}/authors/daniel-sting-martinez-padron'>Daniel Sting Martinez-Padron</a>
@@ -1639,6 +1691,7 @@ permalink: /authors/
 <a href='{{ site.baseurl }}/authors/angelica-mercedes-nivia-vargas'>Angèlica Mercedes Nivia-Vargas</a>
 <a href='{{ site.baseurl }}/authors/kenzo-nonami'>Kenzo Nonami</a>
 <a href='{{ site.baseurl }}/authors/norjulia-mohamad-nordin'>Norjulia Mohamad Nordin</a>
+<a href='{{ site.baseurl }}/authors/juan-noriega'>Juan Noriega</a>
 <a href='{{ site.baseurl }}/authors/dorothee-normand-cyrot'>Dorothée Normand-Cyrot</a>
 <a href='{{ site.baseurl }}/authors/b-nortmann'>B. Nortmann</a>
 <a href='{{ site.baseurl }}/authors/giuseppe-notarstefano'>Giuseppe Notarstefano</a>
@@ -1680,6 +1733,7 @@ permalink: /authors/
 <a href='{{ site.baseurl }}/authors/elias-paakkunainen'>Elias Paakkunainen</a>
 <a href='{{ site.baseurl }}/authors/jesus-munoz-pacheco'>Jesús Muñoz Pacheco</a>
 <a href='{{ site.baseurl }}/authors/g-p-padilla'>G. P. Padilla</a>
+<a href='{{ site.baseurl }}/authors/nikhil-pagar'>Nikhil Pagar</a>
 <a href='{{ site.baseurl }}/authors/ilaria-paglianti'>Ilaria Paglianti</a>
 <a href='{{ site.baseurl }}/authors/majid-pahlevani'>Majid Pahlevani</a>
 <a href='{{ site.baseurl }}/authors/gabriel-v-paim'>Gabriel V. Paim</a>
@@ -1705,9 +1759,11 @@ permalink: /authors/
 <a href='{{ site.baseurl }}/authors/j-c-flores-paredes'>J. C. Flores Paredes</a>
 <a href='{{ site.baseurl }}/authors/jinkyoo-park'>Jinkyoo Park</a>
 <a href='{{ site.baseurl }}/authors/ju-h-park'>Ju H. Park</a>
+<a href='{{ site.baseurl }}/authors/jafarali-parol'>Jafarali Parol</a>
 <a href='{{ site.baseurl }}/authors/ignacio-parraguez-garrido'>Ignacio Parraguez-Garrido</a>
 <a href='{{ site.baseurl }}/authors/massimiliano-passalacqua'>Massimiliano Passalacqua</a>
 <a href='{{ site.baseurl }}/authors/ramkrishna-pasumarthy'>Ramkrishna Pasumarthy</a>
+<a href='{{ site.baseurl }}/authors/madhumita-patil'>Madhumita Patil</a>
 <a href='{{ site.baseurl }}/authors/mayuresh-patil'>Mayuresh Patil</a>
 <a href='{{ site.baseurl }}/authors/diego-patino'>Diego Patino</a>
 <a href='{{ site.baseurl }}/authors/lassi-paunonen'>Lassi Paunonen</a>
@@ -1738,6 +1794,7 @@ permalink: /authors/
 <a href='{{ site.baseurl }}/authors/jan-peters'>Jan Peters</a>
 <a href='{{ site.baseurl }}/authors/till-peters'>Till Peters</a>
 <a href='{{ site.baseurl }}/authors/antoine-petit'>Antoine Petit</a>
+<a href='{{ site.baseurl }}/authors/rayyan-petkar'>Rayyan Petkar</a>
 <a href='{{ site.baseurl }}/authors/rasool-peykarporsan'>Rasool Peykarporsan</a>
 <a href='{{ site.baseurl }}/authors/martin-pfeifer'>Martin Pfeifer</a>
 <a href='{{ site.baseurl }}/authors/silja-pfeiffer'>Silja Pfeiffer</a>
@@ -1796,6 +1853,7 @@ permalink: /authors/
 ## Q
 <div class='grid'>
 <a href='{{ site.baseurl }}/authors/guoyuan-qi'>Guoyuan Qi</a>
+<a href='{{ site.baseurl }}/authors/zhenghong-qi'>Zhenghong Qi</a>
 <a href='{{ site.baseurl }}/authors/jing-qian'>Jing Qian</a>
 <a href='{{ site.baseurl }}/authors/yanping-qian'>Yanping Qian</a>
 <a href='{{ site.baseurl }}/authors/chaoqian-qiao'>Chaoqian Qiao</a>
@@ -1812,6 +1870,7 @@ permalink: /authors/
 <a href='{{ site.baseurl }}/authors/weidong-qu'>Weidong Qu</a>
 <a href='{{ site.baseurl }}/authors/y-b-qu'>Y.B. Qu</a>
 <a href='{{ site.baseurl }}/authors/yanbin-qu'>Yanbin Qu</a>
+<a href='{{ site.baseurl }}/authors/xiangjun-quan'>Xiangjun Quan</a>
 <a href='{{ site.baseurl }}/authors/isabelle-queinnec'>Isabelle Queinnec</a>
 <a href='{{ site.baseurl }}/authors/nicanor-quijano'>Nicanor Quijano</a>
 <a href='{{ site.baseurl }}/authors/aminuddin-qureshi'>Aminuddin Qureshi</a>
@@ -1822,6 +1881,7 @@ permalink: /authors/
 <a href='{{ site.baseurl }}/authors/miguel-e-rodriguez-r-y'>Miguel E. Rodriguez R.y</a>
 <a href='{{ site.baseurl }}/authors/arkaitz-rabanal'>Arkaitz Rabanal</a>
 <a href='{{ site.baseurl }}/authors/kanty-rabenorosoa'>Kanty Rabenorosoa</a>
+<a href='{{ site.baseurl }}/authors/mohammad-rahman'>Mohammad Rahman</a>
 <a href='{{ site.baseurl }}/authors/mathis-raibaud'>Mathis Raibaud</a>
 <a href='{{ site.baseurl }}/authors/cesareo-raimundez'>Cesáreo Raimúndez</a>
 <a href='{{ site.baseurl }}/authors/jorg-raisch'>Jörg Raisch</a>
@@ -1837,6 +1897,7 @@ permalink: /authors/
 <a href='{{ site.baseurl }}/authors/fernanda-ramos-garcia'>Fernanda Ramos-García</a>
 <a href='{{ site.baseurl }}/authors/hubert-rams'>Hubert Rams</a>
 <a href='{{ site.baseurl }}/authors/yan-ran'>Yan Ran</a>
+<a href='{{ site.baseurl }}/authors/mitu-ranjan'>Mitu Ranjan</a>
 <a href='{{ site.baseurl }}/authors/s-rao'>S. Rao</a>
 <a href='{{ site.baseurl }}/authors/paolo-rapisarda'>Paolo Rapisarda</a>
 <a href='{{ site.baseurl }}/authors/ramy-rashad'>Ramy Rashad</a>
@@ -2014,6 +2075,7 @@ permalink: /authors/
 <a href='{{ site.baseurl }}/authors/masoud-shahabadini'>Masoud Shahabadini</a>
 <a href='{{ site.baseurl }}/authors/abdullah-shahin'>Abdullah Shahin</a>
 <a href='{{ site.baseurl }}/authors/erfan-shahriari'>Erfan Shahriari</a>
+<a href='{{ site.baseurl }}/authors/yacov-a-shamash'>Yacov A. Shamash</a>
 <a href='{{ site.baseurl }}/authors/bingqiang-shan'>Bingqiang Shan</a>
 <a href='{{ site.baseurl }}/authors/huiyu-shang'>Huiyu Shang</a>
 <a href='{{ site.baseurl }}/authors/shuonan-shang'>Shuonan Shang</a>
@@ -2023,6 +2085,7 @@ permalink: /authors/
 <a href='{{ site.baseurl }}/authors/liwei-shao'>Liwei Shao</a>
 <a href='{{ site.baseurl }}/authors/nuan-shao'>Nuan Shao</a>
 <a href='{{ site.baseurl }}/authors/yuning-shao'>Yuning Shao</a>
+<a href='{{ site.baseurl }}/authors/zhijiang-shao'>Zhijiang Shao</a>
 <a href='{{ site.baseurl }}/authors/d-sharma'>D. Sharma</a>
 <a href='{{ site.baseurl }}/authors/harsh-sharma'>Harsh Sharma</a>
 <a href='{{ site.baseurl }}/authors/punit-sharma'>Punit Sharma</a>
@@ -2034,12 +2097,14 @@ permalink: /authors/
 <a href='{{ site.baseurl }}/authors/haotian-shen'>Haotian Shen</a>
 <a href='{{ site.baseurl }}/authors/hesong-shen'>Hesong Shen</a>
 <a href='{{ site.baseurl }}/authors/jinglai-shen'>Jinglai Shen</a>
+<a href='{{ site.baseurl }}/authors/qing-shen'>Qing Shen</a>
 <a href='{{ site.baseurl }}/authors/tielong-shen'>Tielong Shen</a>
 <a href='{{ site.baseurl }}/authors/xuejun-shen'>Xuejun Shen</a>
 <a href='{{ site.baseurl }}/authors/yujie-shen'>Yujie Shen</a>
 <a href='{{ site.baseurl }}/authors/zhan-shen'>Zhan Shen</a>
 <a href='{{ site.baseurl }}/authors/bo-sheng'>Bo Sheng</a>
 <a href='{{ site.baseurl }}/authors/boyang-shi'>Boyang Shi</a>
+<a href='{{ site.baseurl }}/authors/chenglu-shi'>Chenglu Shi</a>
 <a href='{{ site.baseurl }}/authors/f-shi'>F. Shi</a>
 <a href='{{ site.baseurl }}/authors/guoyou-shi'>Guoyou Shi</a>
 <a href='{{ site.baseurl }}/authors/hao-shi'>Hao Shi</a>
@@ -2096,6 +2161,7 @@ permalink: /authors/
 <a href='{{ site.baseurl }}/authors/mario-spirito'>Mario Spirito</a>
 <a href='{{ site.baseurl }}/authors/david-i-spivak'>David I. Spivak</a>
 <a href='{{ site.baseurl }}/authors/olivier-sprangers'>Olivier Sprangers</a>
+<a href='{{ site.baseurl }}/authors/kanyarat-srichaiwong'>Kanyarat Srichaiwong</a>
 <a href='{{ site.baseurl }}/authors/thanet-sriprom'>Thanet Sriprom</a>
 <a href='{{ site.baseurl }}/authors/geoff-stacey'>Geoff Stacey</a>
 <a href='{{ site.baseurl }}/authors/richard-stadlmayr'>Richard Stadlmayr</a>
@@ -2148,6 +2214,7 @@ permalink: /authors/
 <a href='{{ site.baseurl }}/authors/zhijian-sun'>Zhijian Sun</a>
 <a href='{{ site.baseurl }}/authors/zhiyong-sun'>Zhiyong Sun</a>
 <a href='{{ site.baseurl }}/authors/m-suriyah'>M. Suriyah</a>
+<a href='{{ site.baseurl }}/authors/uday-suryawanshi'>Uday Suryawanshi</a>
 <a href='{{ site.baseurl }}/authors/thong-in-suyata'>Thong-In Suyata</a>
 <a href='{{ site.baseurl }}/authors/b-svetozarevic'>B. Svetozarevic</a>
 <a href='{{ site.baseurl }}/authors/gabor-szederkenyi'>Gabor Szederkenyi</a>
@@ -2160,6 +2227,7 @@ permalink: /authors/
 <a href='{{ site.baseurl }}/authors/elham-tajik'>Elham Tajik</a>
 <a href='{{ site.baseurl }}/authors/kentaro-takagi'>Kentaro Takagi</a>
 <a href='{{ site.baseurl }}/authors/takumu-takagi'>Takumu Takagi</a>
+<a href='{{ site.baseurl }}/authors/chiraphon-takeang'>Chiraphon Takeang</a>
 <a href='{{ site.baseurl }}/authors/tomoya-takeuchi'>Tomoya Takeuchi</a>
 <a href='{{ site.baseurl }}/authors/noureddine-takorabet'>Noureddine Takorabet</a>
 <a href='{{ site.baseurl }}/authors/viswanath-talasila'>Viswanath Talasila</a>
@@ -2171,6 +2239,7 @@ permalink: /authors/
 <a href='{{ site.baseurl }}/authors/dewei-tang'>Dewei Tang</a>
 <a href='{{ site.baseurl }}/authors/fen-tang'>Fen Tang</a>
 <a href='{{ site.baseurl }}/authors/jacky-tang'>Jacky Tang</a>
+<a href='{{ site.baseurl }}/authors/jundong-tang'>Jundong Tang</a>
 <a href='{{ site.baseurl }}/authors/shu-xia-tang'>Shu‐Xia Tang</a>
 <a href='{{ site.baseurl }}/authors/wensheng-tang'>Wensheng Tang</a>
 <a href='{{ site.baseurl }}/authors/yaping-tang'>Yaping Tang</a>
@@ -2180,6 +2249,7 @@ permalink: /authors/
 <a href='{{ site.baseurl }}/authors/yuliang-tang'>Yuliang Tang</a>
 <a href='{{ site.baseurl }}/authors/zhen-tang'>Zhen Tang</a>
 <a href='{{ site.baseurl }}/authors/mitsuru-taniguchi'>Mitsuru Taniguchi</a>
+<a href='{{ site.baseurl }}/authors/jiatao-tao'>Jiatao Tao</a>
 <a href='{{ site.baseurl }}/authors/long-tao'>Long Tao</a>
 <a href='{{ site.baseurl }}/authors/mo-tao'>Mo Tao</a>
 <a href='{{ site.baseurl }}/authors/juan-cristobal-alcaraz-tapia'>Juan Cristobal Alcaraz Tapia</a>
@@ -2206,6 +2276,7 @@ permalink: /authors/
 <a href='{{ site.baseurl }}/authors/vaishnavi-thesma'>Vaishnavi Thesma</a>
 <a href='{{ site.baseurl }}/authors/ramanathan-thiagarajan'>Ramanathan Thiagarajan</a>
 <a href='{{ site.baseurl }}/authors/alexis-thibault'>Alexis Thibault</a>
+<a href='{{ site.baseurl }}/authors/wichet-thipprasert'>Wichet Thipprasert</a>
 <a href='{{ site.baseurl }}/authors/tobias-thoma'>Tobias Thoma</a>
 <a href='{{ site.baseurl }}/authors/gray-c-thomas'>Gray C. Thomas</a>
 <a href='{{ site.baseurl }}/authors/daniel-thomasset'>Daniel Thomasset</a>
@@ -2219,6 +2290,7 @@ permalink: /authors/
 <a href='{{ site.baseurl }}/authors/ho-phuoc-tien'>Ho Phuoc Tien</a>
 <a href='{{ site.baseurl }}/authors/julia-timmermann'>Julia Timmermann</a>
 <a href='{{ site.baseurl }}/authors/caren-tischendorf'>Caren Tischendorf</a>
+<a href='{{ site.baseurl }}/authors/deepak-tiwari'>Deepak Tiwari</a>
 <a href='{{ site.baseurl }}/authors/slim-tnani'>Slim Tnani</a>
 <a href='{{ site.baseurl }}/authors/naohiro-toda'>Naohiro Toda</a>
 <a href='{{ site.baseurl }}/authors/ali-tofighi'>Ali Tofighi</a>
@@ -2331,6 +2403,7 @@ permalink: /authors/
 <a href='{{ site.baseurl }}/authors/arne-wahrburg'>Arne Wahrburg</a>
 <a href='{{ site.baseurl }}/authors/ian-d-walker'>Ian D. Walker</a>
 <a href='{{ site.baseurl }}/authors/maarten-van-walstijn'>Maarten Van Walstijn</a>
+<a href='{{ site.baseurl }}/authors/yi-wan'>Yi Wan</a>
 <a href='{{ site.baseurl }}/authors/anhong-wang'>Anhong Wang</a>
 <a href='{{ site.baseurl }}/authors/bing-wang'>Bing Wang</a>
 <a href='{{ site.baseurl }}/authors/chao-wang'>Chao Wang</a>
@@ -2369,6 +2442,7 @@ permalink: /authors/
 <a href='{{ site.baseurl }}/authors/mian-wang'>Mian Wang</a>
 <a href='{{ site.baseurl }}/authors/min-wang'>Min Wang</a>
 <a href='{{ site.baseurl }}/authors/mingji-wang'>Mingji Wang</a>
+<a href='{{ site.baseurl }}/authors/mingxuan-wang'>Mingxuan Wang</a>
 <a href='{{ site.baseurl }}/authors/na-wang'>Na Wang</a>
 <a href='{{ site.baseurl }}/authors/peng-wang'>Peng Wang</a>
 <a href='{{ site.baseurl }}/authors/pengcheng-wang'>Pengcheng Wang</a>
@@ -2376,6 +2450,7 @@ permalink: /authors/
 <a href='{{ site.baseurl }}/authors/qingzhi-wang'>Qingzhi Wang</a>
 <a href='{{ site.baseurl }}/authors/rong-lin-wang'>Rong-lin Wang</a>
 <a href='{{ site.baseurl }}/authors/rui-wang'>Rui Wang</a>
+<a href='{{ site.baseurl }}/authors/shaoping-wang'>Shaoping Wang</a>
 <a href='{{ site.baseurl }}/authors/shixian-wang'>Shixian Wang</a>
 <a href='{{ site.baseurl }}/authors/shu-wang'>Shu Wang</a>
 <a href='{{ site.baseurl }}/authors/shubo-wang'>Shubo Wang</a>
@@ -2391,7 +2466,9 @@ permalink: /authors/
 <a href='{{ site.baseurl }}/authors/xing-wang'>Xing Wang</a>
 <a href='{{ site.baseurl }}/authors/xinghu-wang'>Xinghu Wang</a>
 <a href='{{ site.baseurl }}/authors/xinyu-wang'>Xinyu Wang</a>
+<a href='{{ site.baseurl }}/authors/xuyang-wang'>Xuyang Wang</a>
 <a href='{{ site.baseurl }}/authors/yanjie-wang'>Yanjie Wang</a>
+<a href='{{ site.baseurl }}/authors/yanqian-wang'>Yanqian Wang</a>
 <a href='{{ site.baseurl }}/authors/yaonan-wang'>Yaonan Wang</a>
 <a href='{{ site.baseurl }}/authors/yaoqiang-wang'>Yaoqiang Wang</a>
 <a href='{{ site.baseurl }}/authors/yaowu-wang'>Yaowu Wang</a>
@@ -2441,6 +2518,7 @@ permalink: /authors/
 <a href='{{ site.baseurl }}/authors/george-weiss'>George Weiss</a>
 <a href='{{ site.baseurl }}/authors/fushuan-wen'>Fushuan Wen</a>
 <a href='{{ site.baseurl }}/authors/jinglong-wen'>Jinglong Wen</a>
+<a href='{{ site.baseurl }}/authors/yang-weng'>Yang Weng</a>
 <a href='{{ site.baseurl }}/authors/victor-wetzel'>Victor Wetzel</a>
 <a href='{{ site.baseurl }}/authors/patrick-wheeler'>Patrick Wheeler</a>
 <a href='{{ site.baseurl }}/authors/samuel-widman'>Samuel Widman</a>
@@ -2471,6 +2549,7 @@ permalink: /authors/
 <a href='{{ site.baseurl }}/authors/qiuxuan-wu'>Qiuxuan Wu</a>
 <a href='{{ site.baseurl }}/authors/renhan-wu'>Renhan Wu</a>
 <a href='{{ site.baseurl }}/authors/sixu-wu'>Sixu Wu</a>
+<a href='{{ site.baseurl }}/authors/tike-wu'>Tike Wu</a>
 <a href='{{ site.baseurl }}/authors/weimin-wu'>Weimin Wu</a>
 <a href='{{ site.baseurl }}/authors/weiren-wu'>Weiren Wu</a>
 <a href='{{ site.baseurl }}/authors/wentao-wu'>Wentao Wu</a>
@@ -2511,9 +2590,12 @@ permalink: /authors/
 <a href='{{ site.baseurl }}/authors/xiangyang-xing'>Xiangyang Xing</a>
 <a href='{{ site.baseurl }}/authors/ji-xingmin'>Ji Xingmin</a>
 <a href='{{ site.baseurl }}/authors/c-xu'>C. Xu</a>
+<a href='{{ site.baseurl }}/authors/changyi-xu'>Changyi Xu</a>
 <a href='{{ site.baseurl }}/authors/dajun-xu'>Dajun Xu</a>
 <a href='{{ site.baseurl }}/authors/hongguo-xu'>Hongguo Xu</a>
+<a href='{{ site.baseurl }}/authors/hongzu-xu'>Hongzu Xu</a>
 <a href='{{ site.baseurl }}/authors/jianying-xu'>Jianying Xu</a>
+<a href='{{ site.baseurl }}/authors/jun-xu'>Jun Xu</a>
 <a href='{{ site.baseurl }}/authors/kang-li-xu'>Kang-Li Xu</a>
 <a href='{{ site.baseurl }}/authors/kangli-xu'>Kangli Xu</a>
 <a href='{{ site.baseurl }}/authors/liang-xu'>Liang Xu</a>
@@ -2562,7 +2644,9 @@ permalink: /authors/
 <a href='{{ site.baseurl }}/authors/zhaoxu-yan'>Zhaoxu Yan</a>
 <a href='{{ site.baseurl }}/authors/bo-yang'>Bo Yang</a>
 <a href='{{ site.baseurl }}/authors/dongying-yang'>Dongying Yang</a>
+<a href='{{ site.baseurl }}/authors/endong-yang'>Endong Yang</a>
 <a href='{{ site.baseurl }}/authors/fan-yang'>Fan Yang</a>
+<a href='{{ site.baseurl }}/authors/guangya-yang'>Guangya Yang</a>
 <a href='{{ site.baseurl }}/authors/haitao-yang'>Haitao Yang</a>
 <a href='{{ site.baseurl }}/authors/hao-yang'>Hao Yang</a>
 <a href='{{ site.baseurl }}/authors/haolin-yang'>Haolin Yang</a>
@@ -2580,6 +2664,7 @@ permalink: /authors/
 <a href='{{ site.baseurl }}/authors/xingxi-yang'>Xingxi Yang</a>
 <a href='{{ site.baseurl }}/authors/xuerui-yang'>Xuerui Yang</a>
 <a href='{{ site.baseurl }}/authors/yidong-yang'>Yidong Yang</a>
+<a href='{{ site.baseurl }}/authors/yuanbin-yang'>Yuanbin Yang</a>
 <a href='{{ site.baseurl }}/authors/zeng-yang'>Zeng Yang</a>
 <a href='{{ site.baseurl }}/authors/zhibo-yang'>Zhibo Yang</a>
 <a href='{{ site.baseurl }}/authors/zhiqing-yang'>Zhiqing Yang</a>
@@ -2660,12 +2745,15 @@ permalink: /authors/
 <a href='{{ site.baseurl }}/authors/falak-zentout'>Falak Zentout</a>
 <a href='{{ site.baseurl }}/authors/xiaoming-zha'>Xiaoming Zha</a>
 <a href='{{ site.baseurl }}/authors/jiawen-zhan'>Jiawen Zhan</a>
+<a href='{{ site.baseurl }}/authors/shuo-zhan'>Shuo Zhan</a>
 <a href='{{ site.baseurl }}/authors/bai-le-zhang'>Bai Le Zhang</a>
 <a href='{{ site.baseurl }}/authors/binghua-zhang'>Binghua Zhang</a>
+<a href='{{ site.baseurl }}/authors/chao-zhang'>Chao Zhang</a>
 <a href='{{ site.baseurl }}/authors/chenghui-zhang'>Chenghui Zhang</a>
 <a href='{{ site.baseurl }}/authors/chi-zhang'>Chi Zhang</a>
 <a href='{{ site.baseurl }}/authors/chuan-ke-zhang'>Chuan-Ke Zhang</a>
 <a href='{{ site.baseurl }}/authors/da-wei-zhang'>Da-Wei Zhang</a>
+<a href='{{ site.baseurl }}/authors/fei-zhang'>Fei Zhang</a>
 <a href='{{ site.baseurl }}/authors/fengli-zhang'>Fengli Zhang</a>
 <a href='{{ site.baseurl }}/authors/guangyuan-zhang'>Guangyuan Zhang</a>
 <a href='{{ site.baseurl }}/authors/guoqing-zhang'>Guoqing Zhang</a>
@@ -2684,6 +2772,7 @@ permalink: /authors/
 <a href='{{ site.baseurl }}/authors/lixin-zhang'>Lixin Zhang</a>
 <a href='{{ site.baseurl }}/authors/lu-zhang'>Lu Zhang</a>
 <a href='{{ site.baseurl }}/authors/meng-zhang'>Meng Zhang</a>
+<a href='{{ site.baseurl }}/authors/peng-zhang'>Peng Zhang</a>
 <a href='{{ site.baseurl }}/authors/pengfei-zhang'>Pengfei Zhang</a>
 <a href='{{ site.baseurl }}/authors/pinjia-zhang'>Pinjia Zhang</a>
 <a href='{{ site.baseurl }}/authors/qi-zhang'>Qi Zhang</a>
@@ -2693,6 +2782,8 @@ permalink: /authors/
 <a href='{{ site.baseurl }}/authors/rui-zhang'>Rui Zhang</a>
 <a href='{{ site.baseurl }}/authors/ruili-zhang'>Ruili Zhang</a>
 <a href='{{ site.baseurl }}/authors/shuyou-zhang'>Shuyou Zhang</a>
+<a href='{{ site.baseurl }}/authors/songyuan-zhang'>Songyuan Zhang</a>
+<a href='{{ site.baseurl }}/authors/suhan-zhang'>Suhan Zhang</a>
 <a href='{{ site.baseurl }}/authors/tao-zhang'>Tao Zhang</a>
 <a href='{{ site.baseurl }}/authors/tiedong-zhang'>Tiedong Zhang</a>
 <a href='{{ site.baseurl }}/authors/wei-zhang'>Wei Zhang</a>
@@ -2737,6 +2828,7 @@ permalink: /authors/
 <a href='{{ site.baseurl }}/authors/xudong-zhao'>Xudong Zhao</a>
 <a href='{{ site.baseurl }}/authors/yang-zhao'>Yang Zhao</a>
 <a href='{{ site.baseurl }}/authors/yi-zhao'>Yi Zhao</a>
+<a href='{{ site.baseurl }}/authors/ying-zhao'>Ying Zhao</a>
 <a href='{{ site.baseurl }}/authors/yujiao-zhao'>Yujiao Zhao</a>
 <a href='{{ site.baseurl }}/authors/zhenxing-zhao'>Zhenxing Zhao</a>
 <a href='{{ site.baseurl }}/authors/ziyang-zhen'>Ziyang Zhen</a>
@@ -2767,6 +2859,8 @@ permalink: /authors/
 <a href='{{ site.baseurl }}/authors/weijun-zhou'>Weijun Zhou</a>
 <a href='{{ site.baseurl }}/authors/wuneng-zhou'>Wuneng Zhou</a>
 <a href='{{ site.baseurl }}/authors/yichen-zhou'>Yichen Zhou</a>
+<a href='{{ site.baseurl }}/authors/yifan-zhou'>Yifan Zhou</a>
+<a href='{{ site.baseurl }}/authors/zifan-zhou'>Zifan Zhou</a>
 <a href='{{ site.baseurl }}/authors/aiqing-zhu'>Aiqing Zhu</a>
 <a href='{{ site.baseurl }}/authors/aiyun-zhu'>Aiyun Zhu</a>
 <a href='{{ site.baseurl }}/authors/dalei-zhu'>Dalei Zhu</a>
@@ -2775,6 +2869,7 @@ permalink: /authors/
 <a href='{{ site.baseurl }}/authors/lixun-zhu'>Lixun Zhu</a>
 <a href='{{ site.baseurl }}/authors/ning-zhu'>Ning Zhu</a>
 <a href='{{ site.baseurl }}/authors/quanmin-zhu'>Quanmin Zhu</a>
+<a href='{{ site.baseurl }}/authors/wenxin-zhu'>Wenxin Zhu</a>
 <a href='{{ site.baseurl }}/authors/xiaoyi-zhu'>Xiaoyi Zhu</a>
 <a href='{{ site.baseurl }}/authors/xiaoying-zhu'>Xiaoying Zhu</a>
 <a href='{{ site.baseurl }}/authors/yao-zhu'>Yao Zhu</a>

@@ -4,9 +4,11 @@ permalink: /authors/flavio-luiz-cardoso-ribeiro
 ---
 
 <h3 id="number-posts">There are ... items referenced.</h3>
-<p id='info-authors'>Alternative author names: Flávio Luiz Cardoso-Ribeiro, Flavio Luiz Cardoso-Ribeiro.</p>
+<p id='info-authors'>Alternative author names: Flávio Luiz Cardoso-Ribeiro, Flavio Luiz Cardoso-Ribeiro, F.L. Cardoso-Ribeiro.</p>
 <hr />
 <ul class="post-list">
+<li><span class='post-meta'>2026 -- J.E. Durán-Delfín, C.D. García-Beltrán, M.E. Guerrero-Sánchez, F.L. Cardoso-Ribeiro, G. Valencia-Palomo, O. Hernández-González</span><h3><a class='post-link' href="{{ site.baseurl }}/modeling-and-passivity-based-control-of-a-variable-mass-micromissile-within-the-port-hamiltonian-framework">Modeling and passivity-based control of a variable-mass micromissile within the port-Hamiltonian framework</a></h3></li>
+<li><span class='post-meta'>2026 -- Lucas Casaril, Flavio Luiz Cardoso-Ribeiro, Luiz Carlos Góes</span><h3><a class='post-link' href="{{ site.baseurl }}/bond-graph-port-hamiltonian-based-physics-informed-neural-networks-for-longitudinal-flight-dynamics">Bond Graph/Port-Hamiltonian Based Physics-Informed Neural Networks for Longitudinal Flight Dynamics</a></h3></li>
 <li><span class='post-meta'>2025 -- Flávio Luiz Cardoso-Ribeiro, Ghislain Haine, Laurent Lefèvre, Denis Matignon</span><h3><a class='post-link' href="{{ site.baseurl }}/rotational-shallow-water-equations-with-viscous-damping-and-boundary-control-structure-preserving-spatial-discretization">Rotational shallow water equations with viscous damping and boundary control: structure-preserving spatial discretization</a></h3></li>
 <li><span class='post-meta'>2024 -- João Erick de Mattos Fernandes, Flávio Luiz Cardoso-Ribeiro, Mauricio Andrés Varela Morales</span><h3><a class='post-link' href="{{ site.baseurl }}/a-port-hamiltonian-model-of-airplane-longitudinal-dynamics">A port-Hamiltonian model of airplane longitudinal dynamics</a></h3></li>
 <li><span class='post-meta'>2024 -- Flávio Luiz Cardoso-Ribeiro, Ghislain Haine, Yann Le Gorrec, Denis Matignon, Hector Ramirez</span><h3><a class='post-link' href="{{ site.baseurl }}/port-hamiltonian-formulations-for-the-modeling-simulation-and-control-of-fluids">Port-Hamiltonian formulations for the modeling, simulation and control of fluids</a></h3></li>
