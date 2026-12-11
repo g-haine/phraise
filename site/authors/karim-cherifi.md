@@ -7,6 +7,7 @@ permalink: /authors/karim-cherifi
 <p id='info-authors'>Alternative author names: Karim Cherifi, K. Cherifi.</p>
 <hr />
 <ul class="post-list">
+<li><span class='post-meta'>2026 -- Karim Cherifi, Nicolas Gillis, Punit Sharma</span><h3><a class='post-link' href="{{ site.baseurl }}/computing-the-nearest-scattering-passive-system">Computing the nearest scattering passive system</a></h3></li>
 <li><span class='post-meta'>2026 -- K. Cherifi, A. El Messaoudi, H. Gernandt, M. Roschkowski</span><h3><a class='post-link' href="{{ site.baseurl }}/nonlinear-port-hamiltonian-system-identification-from-input-state-output-data-iso-phnn">Nonlinear port-Hamiltonian system identification from input-state-output data (ISO-pHNN)</a></h3></li>
 <li><span class='post-meta'>2025 -- Karim Cherifi, Hannes Gernandt, Dorothea Hinsen, Volker Mehrmann, Riccardo Morandin</span><h3><a class='post-link' href="{{ site.baseurl }}/relationship-between-dissipativity-concepts-for-linear-time-varying-port-hamiltonian-systems">Relationship between dissipativity concepts for linear time-varying port-Hamiltonian systems</a></h3></li>
 <li><span class='post-meta'>2024 -- Karim Cherifi, Hannes Gernandt, Dorothea Hinsen, Volker Mehrmann</span><h3><a class='post-link' href="{{ site.baseurl }}/on-discrete-time-dissipative-port-hamiltonian-descriptor-systems">On discrete-time dissipative port-Hamiltonian (descriptor) systems</a></h3></li>

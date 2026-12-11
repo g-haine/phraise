@@ -7,6 +7,7 @@ permalink: /authors/michael-gunther
 <p id='info-authors'>Alternative author names: Michael Günther, M. Günther.</p>
 <hr />
 <ul class="post-list">
+<li><span class='post-meta'>2027 -- Kevin Schäfers, Michael Günther</span><h3><a class='post-link' href="{{ site.baseurl }}/a-hierarchical-splitting-approach-for-n-split-differential-equations">A hierarchical splitting approach for N-split differential equations</a></h3></li>
 <li><span class='post-meta'>2026 -- Andreas Frommer, Michael Günther, Björn Liljegren-Sailer, Nicole Marheineke</span><h3><a class='post-link' href="{{ site.baseurl }}/operator-splitting-for-port-hamiltonian-systems">Operator Splitting for Port-Hamiltonian Systems</a></h3></li>
 <li><span class='post-meta'>2026 -- Andreas Bartel, Malak Diab, Andreas Frommer, Michael Günther</span><h3><a class='post-link' href="{{ site.baseurl }}/operator-splitting-for-semi-explicit-differential-algebraic-equations-and-port-hamiltonian-daes">Operator Splitting for Semi-explicit Differential-Algebraic Equations and Port-Hamiltonian DAEs</a></h3></li>
 <li><span class='post-meta'>2026 -- Matthias Ehrhardt, Michael Günther, Daniel Ševčovič</span><h3><a class='post-link' href="{{ site.baseurl }}/structure-preserving-coupling-and-decoupling-of-port-hamiltonian-systems">Structure-preserving coupling and decoupling of port-Hamiltonian systems</a></h3></li>
