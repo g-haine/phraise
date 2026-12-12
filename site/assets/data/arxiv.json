@@ -1,6 +1,17 @@
 {
-  "generated_at": "2026-12-11T00:13:43Z",
+  "generated_at": "2026-12-12T00:32:09Z",
   "papers": [
+    {
+      "title": "Total Least Squares identification of Kernel Dirac structures",
+      "summary": "Port-Hamiltonian systems modelling has gained traction in recent years due to its cross-domain modelling, excellent interconnectivity and guaranteed dissipativity. However, existing identification methods for these types of systems focus exclusively on obtaining input-state-output representations of the system, which are restricted to modelling the behaviour of a specific input-output mapping. In this work, an alternative parametrization of port-Hamiltonian systems is considered, focusing on the identification of the systems' Dirac structure instead. By shifting to the Dirac structure, signals are treated equally without having to make an a priori distinction between inputs and outputs. Both an ordinary least squares and total least squares approach are considered to estimate the model parameters, of which a comparison is provided for a simulated example, taking into account varying noise levels.",
+      "url": "http://arxiv.org/abs/2612.17211v1",
+      "authors": [
+        "G. J. E. van Otterdijk",
+        "S. Weiland",
+        "M. Schoukens"
+      ],
+      "updated": "2026-12-10"
+    },
     {
       "title": "C-PHAST: Compositional Port-Hamiltonian World Models for Structured Dynamics Transfer",
       "summary": "Predicting how a physical system behaves after a structural change, such as wiring a new generator into a power grid or reusing a leg model on another robot, is hard because the proposed configuration has no training data and testing it directly risks failure. We introduce C-PHAST, a compositional port-Hamiltonian world model that separates how components store and dissipate energy from how they interact. Repeated components share one learned local law, while power-preserving interconnections assemble them into new configurations without retraining and infer hidden starting states from partial measurement histories. For known linear systems, we establish when one component's damping drains energy from another and when an existing sensor improves estimation of a hidden state elsewhere. We also derive error margins under which predictions certify which of two proposed configurations scores better. Across microgrid reconfiguration, partial-sensing forecasting, and zero-shot quadruped transfer, C-PHAST outperforms compositional and black-box baselines. On real Boston Dynamics Spot recordings, a compact composed model matches far larger unconstrained world models on battery-cost movement selection. Probing those exact trained models without refitting exposes what trajectory replay conceals. Unconstrained baselines fit gait correlations and break under direct torque, coasting, or payload changes, whereas C-PHAST learns causal mechanics that stay passive, equivariant, and physically editable without retraining.",
@@ -256,17 +267,6 @@
         "Hannes Wagener"
       ],
       "updated": "2026-11-09"
-    },
-    {
-      "title": "Stochastic Port-Hamiltonian Gaussian Processes for Learning from Noisy Dynamics on Lie Groups",
-      "summary": "Learning predictive models for dynamics is difficult because observations are often sparse and noisy, while the underlying dynamics evolve on nonlinear configuration manifolds and are affected by environmental dissipation and stochastic disturbances. Standard neural dynamics models can fit short-term trajectories but often violate physical structure, accumulate error over long horizons, or rely on parameterizations that introduce singularities such as gimbal lock. We introduce LieSPHGP, a stochastic Gaussian-process framework for learning rigid body dynamics with port-Hamiltonian structure and stability-aware robustness. LieSPHGP represents motion on Lie groups and Lie algebras, enabling coordinate-consistent optimization without singular parameterizations. Learned mass, potential energy, dissipation, and control components retain physical roles and a separate diffusion term represents stochastic forcing. Each component is modeled by Matérn kernel Gaussian processes which capture uncertainty induced by noisy observations. To improve physical validity, Lie group exponential map updates preserve rotational constraints, while positive-definite damping ensures nonnegative deterministic energy dissipation. The implicit-explicit integrator additionally provides unconditional stability for the frozen linear damping subsystem. The resulting model learns predictive dynamics that are robust to noise, respect rigid body geometry, and capture both intrinsic motion and environmental dissipation. Experiments on various noisy rigid body benchmarks show improved prediction accuracy, stronger long-horizon stability, and better satisfaction of manifold constraints compared with neural dynamics baselines. Code, data and interactive results are available on the project website: https://thribhuvanrapolu.github.io/liesphgp/",
-      "url": "http://arxiv.org/abs/2611.10864v1",
-      "authors": [
-        "Thribhuvan Rapolu",
-        "Luke McLennan",
-        "Chandrajit Bajaj"
-      ],
-      "updated": "2026-11-07"
     }
   ]
 }
