@@ -1,6 +1,32 @@
 {
-  "generated_at": "2026-12-12T00:32:09Z",
+  "generated_at": "2026-12-15T03:40:41Z",
   "papers": [
+    {
+      "title": "Symbolic identification of high-dimensional nonlinear port-Hamiltonian systems on graphs",
+      "summary": "This paper introduces an extension of PH-Symb to high-dimensional nonlinear port-Hamiltonian (pH) systems arising from the spatial discretization of distributed-parameter systems, aiming to construct explicit pH models on graphs. Each node and edge of the graph is described by a Kolmogorov--Arnold network (KAN). The pH structure is enforced by construction, and each network admits a symbolic interpretation. The proposed method is illustrated on a two-dimensional grid of nonlinear mass-spring-damper systems, representing a finite-dimensional approximation of a distributed-parameter mechanical system. We show that, when nodes and edges of the same orientation share the same parameters and the input locations are known, a model learned on a small graph extends to larger graphs without retraining, and that a short calibration of the coefficients suffices when the parameters differ but the nonlinearities are the same.",
+      "url": "http://arxiv.org/abs/2612.18290v1",
+      "authors": [
+        "Achraf El Messaoudi",
+        "Karim Cherifi",
+        "Yann Le Gorrec",
+        "Yongxin Wu"
+      ],
+      "updated": "2026-12-11"
+    },
+    {
+      "title": "Bayesian Hamiltonian Neural Networks for Scalable Probabilistic Dynamics Learning",
+      "summary": "Port-Hamiltonian neural networks learn energy-consistent dynamics models from data, but provide no measure of their predictive uncertainty. Related energy-constrained Gaussian Process (GP) models quantify this uncertainty in closed form, yet their cubic computational cost restricts them to sparse data. To resolve this limitation, we propose Bayesian Hamiltonian Neural Networks (B-HNNs), which approximate a system's energy function, the Hamiltonian, with a neural Bayesian last layer, enabling closed-form uncertainty quantification of both the Hamiltonian and the state dynamics. A closed-form expectation-maximization algorithm then learns the aleatoric measurement noise and the exact last-layer posterior, which captures epistemic uncertainty due to missing data, at negligible cost on top of standard network training. We show that every posterior sample yields an energy-consistent port-Hamiltonian system, enabling multi-step uncertainty propagation, and that, for fixed features, the model is equivalent to an exact GP port-Hamiltonian system with a learned finite-rank kernel. On simulated benchmarks, B-HNNs recover the noise level, distinguish in- from out-of-distribution states, and scale to datasets beyond the reach of GPs, requiring less training computation from $N\\approx230$ on. Thus, B-HNNs provide uncertainty-aware, energy-consistent models for non-sparse data, e.g., for stochastic control or safety-critical applications.",
+      "url": "http://arxiv.org/abs/2612.18115v1",
+      "authors": [
+        "Matthis R. Vosberg",
+        "Niklas Wahlström",
+        "Thomas B. Schön",
+        "Matthias A. Müller",
+        "Thomas Seel",
+        "Jan-Hendrik Ewering"
+      ],
+      "updated": "2026-12-11"
+    },
     {
       "title": "Total Least Squares identification of Kernel Dirac structures",
       "summary": "Port-Hamiltonian systems modelling has gained traction in recent years due to its cross-domain modelling, excellent interconnectivity and guaranteed dissipativity. However, existing identification methods for these types of systems focus exclusively on obtaining input-state-output representations of the system, which are restricted to modelling the behaviour of a specific input-output mapping. In this work, an alternative parametrization of port-Hamiltonian systems is considered, focusing on the identification of the systems' Dirac structure instead. By shifting to the Dirac structure, signals are treated equally without having to make an a priori distinction between inputs and outputs. Both an ordinary least squares and total least squares approach are considered to estimate the model parameters, of which a comparison is provided for a simulated example, taking into account varying noise levels.",
@@ -243,30 +269,6 @@
         "Weijun. Zhou"
       ],
       "updated": "2026-11-11"
-    },
-    {
-      "title": "Cost controllability and predictive control of input-constrained monotone systems on Hilbert spaces",
-      "summary": "Cost controllability, relating controllability and a performance measure like the stage cost in model predictive control (MPC), is a key tool in the stability and suboptimality analysis of closed-loop systems. We establish cost controllability for maximal monotone control systems subject to input constraints, a class encompassing finite- and infinite-dimensional port-Hamiltonian systems with colocated input and output. To this end, we employ a recently proposed saturated feedback to derive state-dependent bounds on the closed-loop cost. Our main result is that cost controllability holds globally with semiglobal exponential rate. We first establish this result in continuous time and then extend it to sampled-data systems. Whereas a qualitative detectability-like property is sufficient for asymptotic convergence of the controller, cost controllability requires quantitative rates. We provide two verifiable conditions ensuring cost controllability with explicit exponential rates: coercivity of the sum of system operator and output injection, and exponential detectability of the linear part. Moreover, under the coercivity condition, the resulting MPC scheme without terminal conditions renders the equilibrium globally asymptotically stable with semiglobal exponential rate already for prediction horizon two. We illustrate our results by a nonlinear finite-dimensional system, a semilinear heat equation and a nonlinearly damped wave equation.",
-      "url": "http://arxiv.org/abs/2611.14393v1",
-      "authors": [
-        "Till Preuster",
-        "Karl Worthmann",
-        "Lars Grüne",
-        "Manuel Schaller"
-      ],
-      "updated": "2026-11-10"
-    },
-    {
-      "title": "Controllability with and without Dissipation - a Port-Hamiltonian Approach",
-      "summary": "A port-Hamiltonian system with energy dissipation can be modelled by connecting a larger, non-dissipative system with a so-called closure relation. We study whether approximative controllability of the dissipative system is characterised by the same property of the larger system. The answer is negative in general, but positive for sufficiently well-structured systems - this is our main result. As a simple illustration, we show how approximate controllability of a wave equation implies approximate controllability of a heat equation.",
-      "url": "http://arxiv.org/abs/2611.12145v1",
-      "authors": [
-        "Jochen Glück",
-        "Anthony Hastir",
-        "Birgit Jacob",
-        "Hannes Wagener"
-      ],
-      "updated": "2026-11-09"
     }
   ]
 }
