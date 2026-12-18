@@ -1,6 +1,19 @@
 {
-  "generated_at": "2026-12-16T17:58:43Z",
+  "generated_at": "2026-12-18T13:55:30Z",
   "papers": [
+    {
+      "title": "DA-PHNO: Disturbance-Aware Port-Hamiltonian Neural ODE for Quadrotor Dynamics Modeling under Wind",
+      "summary": "Accurate dynamics modeling is essential for quadrotor state prediction, planning, and control. By preserving physical structure and energy-balance properties, port-Hamiltonian methods have been widely applied to robot dynamics modeling. However, standard port-Hamiltonian dynamics have limited ability to represent the complex aerodynamic disturbances encountered during wind-disturbed maneuvering flight. To address this challenge, we propose a disturbance-aware port-Hamiltonian neural ordinary differential equation (ODE), termed DA-PHNO, for quadrotor dynamics modeling. DA-PHNO uses port-Hamiltonian dynamics on SE(3) as a structure-preserving backbone and augments it with a temporal context encoder that infers a latent disturbance context from recent control and motion histories. This context conditions a disturbance-force network that injects an additive generalized force into the momentum dynamics, enabling the model to compensate for aerodynamic disturbances induced by wind-disturbed maneuvering flight without altering the port-Hamiltonian backbone. The learned dynamics are integrated in continuous time for open-loop rollout prediction. Experiments on Neural-Fly, a public wind-tunnel benchmark, and WindWall-Quad, our self-collected fan-wall flight dataset, show that our method consistently improves position and velocity rollout prediction over the port-Hamiltonian baseline. Specifically, it reduces the average position and velocity root-mean-square error (RMSE) by 53.1% and 56.5% on Neural-Fly, and by 15.4% and 19.7% on WindWall-Quad, respectively.",
+      "url": "http://arxiv.org/abs/2612.28078v1",
+      "authors": [
+        "Jiyuan Zheng",
+        "Teng Zhang",
+        "Hefeng Zheng",
+        "Hao Wang",
+        "Jian Yang"
+      ],
+      "updated": "2026-12-17"
+    },
     {
       "title": "I-HWM: Identifiable Phase Space for Hamiltonian World Models",
       "summary": "World models learn latent coordinates for prediction and control, whereas canonical Hamiltonian dynamics require position and momentum coordinates. Rotations, mixtures, and rescalings can preserve predictions while changing the Hamiltonian operator in the learned coordinates. Chart contraction and unobserved dynamics can also lower geometric losses without improving the physical vector field. We introduce an identifiable Hamiltonian world model (I-HWM) that anchors an exact-dimensional phase chart to observed configuration and velocity. It defines momentum through a positive-definite metric, fits a one-step port-Hamiltonian transition, and calibrates predicted velocity during training. Experiments on linear and nonlinear systems recover the physical vector field after coordinate identification. Across DreamSAC, TD-MPC2, and GIT-STORM, I-HWM improves return or motion prediction while using the native world-model representations. These architectures span latent imagination, model-predictive control, and Transformer-based visual dynamics, showing that the approach transfers across world models. Our code is available at https://github.com/Stellaris167/I-HWM.",
@@ -262,16 +275,6 @@
         "Pierangelo Masarati"
       ],
       "updated": "2026-11-18"
-    },
-    {
-      "title": "ANCHOR: A Port-Hamiltonian Model for Forecasting Team Dynamics in Human-in-the-Loop Systems",
-      "summary": "Cyber-physical-human systems close a loop around people by sensing human behavior, predict it and act on it. Human teams are a natural target, because collaboration breaks down in ways that a timely prompt could prevent. Collaborative mixed reality makes this loop practical, since each headset senses who speaks, where its wearer looks and who stands together, and it can deliver a light prompt. In this loop, the headsets are sensors, the prompts are actuators and the team is the plant. Closing the loop needs a plant model that is small enough to learn from few teams, safe to iterate and readable by a designer. We propose ANCHOR, which models a team as a ball in an energy bowl. The bottom of the bowl is where the team rests, and it is set by the team's recent behavior, its own history and other teams. Formally, ANCHOR is a switched port-Hamiltonian system with 52 parameters, and each part stands for a testable claim from team psychology. Because of this structure, for any fitted parameters, a forecast moves away from rest only when task progress or a prompt pushes it, and prompts of bounded size that are spaced in time move it a bounded distance. On \\nGroups{} four-person teams held out from training, a team that drifts from its usual behavior returns most of the way within half a minute. After 32 s, about 24% of the deviation remains, and ANCHOR predicted 30%. Forecasts are clearly better when the resting point blends its three sources than when it uses one. ANCHOR matches the accuracy of a black-box baseline with about 40,000 parameters. It anticipates conversation collapse with an AUROC of 0.85. In simulation under assumed prompt effects, it removes 2.2 times as much breakdown time per prompt as periodic prompting.",
-      "url": "http://arxiv.org/abs/2611.19124v1",
-      "authors": [
-        "Diana Romero",
-        "Salma Elmalaki"
-      ],
-      "updated": "2026-11-14"
     }
   ]
 }
