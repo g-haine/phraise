@@ -1,6 +1,26 @@
 {
-  "generated_at": "2026-12-18T13:55:30Z",
+  "generated_at": "2026-12-22T15:01:06Z",
   "papers": [
+    {
+      "title": "Port-Hamiltonian Electromagnetics: Interconnecting Circuits, Cables and Fields",
+      "summary": "We survey the port-Hamiltonian formulation and interconnection of electrical circuits, transmission lines and electromagnetic fields. The resulting models involve differential-algebraic equations, partial differential equations in different space dimensions and partial differential-algebraic equations. A common input-output framework allows us to describe the exchange of power between these systems and to establish energy balances for the coupled models. We illustrate this approach by circuit-line coupling, the interconnection of circuits with Maxwell's equations and their magnetoquasistatic approximation, and the interaction of radiating cables with electromagnetic fields. Particular attention is paid to passivity and well-posedness of the interconnected systems.",
+      "url": "http://arxiv.org/abs/2612.35039v1",
+      "authors": [
+        "Timo Reis"
+      ],
+      "updated": "2026-12-21"
+    },
+    {
+      "title": "Resonant single-qubit gates by transverse flux modulation at the sweet spot of an asymmetric SQUID transmon",
+      "summary": "It is commonly taken for granted that only capacitive coupling can drive transverse transitions of a transmon qubit, while its flux line merely shifts the frequency. For a symmetric SQUID, the superconducting loop of two Josephson junctions that makes the qubit tunable, charge parity forbids flux modulation from driving transitions at zero offset charge. We show that inductive coupling drives them as well: once the SQUID is made deliberately asymmetric, the flux line itself drives Rabi oscillations. The asymmetry adds a transverse term that has been part of the transmon Hamiltonian since its introduction; we establish this term as a qubit drive and give its strength in closed form. The same channel supports single-qubit gates. A 15 ns pulse with a derivative-shaped second component reaches an infidelity of 0.11 parts per million in the ideal model, on par with a charge-driven gate calibrated in the same model, and 20.4 parts per million once relaxation through the drive port is included; for ideal drive ports the two gates share the same trade-off between driving speed and relaxation at equal incident power. Because the gate reuses the flux line that every flux-tunable transmon already carries, the chip needs no capacitive drive port, which opens design choices for large-scale superconducting processors. These are numerical predictions for a reference device, with flux-line scalings proposed as experimental tests.",
+      "url": "http://arxiv.org/abs/2612.31973v1",
+      "authors": [
+        "Jingjing Hu",
+        "Dengfeng Li",
+        "Shuoming An"
+      ],
+      "updated": "2026-12-19"
+    },
     {
       "title": "DA-PHNO: Disturbance-Aware Port-Hamiltonian Neural ODE for Quadrotor Dynamics Modeling under Wind",
       "summary": "Accurate dynamics modeling is essential for quadrotor state prediction, planning, and control. By preserving physical structure and energy-balance properties, port-Hamiltonian methods have been widely applied to robot dynamics modeling. However, standard port-Hamiltonian dynamics have limited ability to represent the complex aerodynamic disturbances encountered during wind-disturbed maneuvering flight. To address this challenge, we propose a disturbance-aware port-Hamiltonian neural ordinary differential equation (ODE), termed DA-PHNO, for quadrotor dynamics modeling. DA-PHNO uses port-Hamiltonian dynamics on SE(3) as a structure-preserving backbone and augments it with a temporal context encoder that infers a latent disturbance context from recent control and motion histories. This context conditions a disturbance-force network that injects an additive generalized force into the momentum dynamics, enabling the model to compensate for aerodynamic disturbances induced by wind-disturbed maneuvering flight without altering the port-Hamiltonian backbone. The learned dynamics are integrated in continuous time for open-loop rollout prediction. Experiments on Neural-Fly, a public wind-tunnel benchmark, and WindWall-Quad, our self-collected fan-wall flight dataset, show that our method consistently improves position and velocity rollout prediction over the port-Hamiltonian baseline. Specifically, it reduces the average position and velocity root-mean-square error (RMSE) by 53.1% and 56.5% on Neural-Fly, and by 15.4% and 19.7% on WindWall-Quad, respectively.",
@@ -253,28 +273,6 @@
         "Zihao Yang"
       ],
       "updated": "2026-11-19"
-    },
-    {
-      "title": "DS3M: Deep structured state space models for nonlinear system identification on modern hardware",
-      "summary": "Neural state-space identification learns dynamical models from measured inputs and outputs. SUBNET combines this task with an encoder that estimates initial states from short measurement histories. Its continuous-time version requires many successive neural-network evaluations during numerical integration, resulting in slow training speed which is a major limitation for practical use cases. We propose deep structured state space models (DS3M), which combine compact nonlinear dynamical components in parallel and in series. Custom GPU kernels implemented with Triton reduce the launch and memory overhead of their sequential evaluation. We explain this construction, describe a port-Hamiltonian variant, and present various benchmark comparisons of accuracy and training time.",
-      "url": "http://arxiv.org/abs/2611.25274v1",
-      "authors": [
-        "Marco Roschkowski",
-        "Hannes Gernandt"
-      ],
-      "updated": "2026-11-18"
-    },
-    {
-      "title": "A curvature-corrected port-Hamiltonian reduced-order model for dissipative sloshing with contact-line hysteresis in low-gravity tanks",
-      "summary": "A physics-based reduced-order model unifies curved-meniscus inertia, viscous losses and nonsmooth contact-line stick-slip in a passive port-Hamiltonian formulation for lateral sloshing in cylindrical tanks. Dirichlet-Neumann and Jacobi operators describe inertia and restoring forces, while a convex potential combines bulk, Stokes-layer and contact-line dissipation. Analytical propagation between stick-slip events supports faster-than-real-time simulation of coupled spacecraft translation and sloshing. The viscous closure agrees within 5% with a reference Stokes calculation, and the model reproduces the Henderson-Miles modal measurements and the Cocciaro hysteretic decay. Across 42 drop-tower and ground measurements, curvature correction reduces the root-mean-square frequency error from 24 to 4%. For flight and ground tests from the Middeck 0-Gravity Dynamics Experiment (MODE), frequency errors range from 0.9 to 7.1%, while ideal contact lines underestimate the damping ratios from the MODE fits by 38-87%. One hysteresis width, calibrated on the lowest orbital water excitation, predicts higher orbital excitations and the ground test with normalised force errors of 11-35%, against 149-208% for an ideal pinned line. It predicts 8.5% resonance softening against 7.3% measured, which the tested one-parameter damping laws miss. Uncertain wetting and remaining response discrepancies motivate damping ranges in spacecraft control analyses.",
-      "url": "http://arxiv.org/abs/2611.24736v1",
-      "authors": [
-        "Gianni Cassoni",
-        "Fabrizio Gennari",
-        "Jacopo Serafini",
-        "Pierangelo Masarati"
-      ],
-      "updated": "2026-11-18"
     }
   ]
 }
