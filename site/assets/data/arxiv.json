@@ -1,6 +1,26 @@
 {
-  "generated_at": "2026-12-22T15:01:06Z",
+  "generated_at": "2026-12-29T15:48:18Z",
   "papers": [
+    {
+      "title": "Adaptive Rejection of Multisinusoidal Disturbances with Time-Varying Amplitudes and Frequencies in a Class of Nonlinear Systems",
+      "summary": "Adaptive rejection of nonstationary multisinusoidal disturbances in nonlinear systems remains challenging when both amplitudes and frequencies are unknown and time varying. Existing approaches often rely on autonomous exosystems, strict Lyapunov conditions, or disturbance-parameter identification. This paper develops an adaptive rejection framework for a class of nonlinear multi-input systems subject to matched multisinusoidal disturbances with known upper bounds on the numbers of components. The amplitudes may be nonconvergent, while their variations and those of the frequencies satisfy distinct integrability conditions without requiring small variation rates. A stable filter and a frozen-time Sylvester identity yield a compact parameterization involving only frequency-dependent coefficients, without requiring an invertible Sylvester solution. An auxiliary dynamic extension ensures asymptotic state regulation and disturbance cancellation without persistent excitation, direct frequency estimation, or parameter-estimate convergence. The stability analysis accommodates non-strict nominal dissipation through a LaSalle-type invariance condition, providing regional convergence guarantees with conditions for global extension. For port-Hamiltonian systems, the extended closed loop admits an explicit port-Hamiltonian representation with additional parameter-variation terms, which reduces to an autonomous port-Hamiltonian system when the disturbance parameters are constant.",
+      "url": "http://arxiv.org/abs/2612.45177v1",
+      "authors": [
+        "M. Reza J. Harandi"
+      ],
+      "updated": "2026-12-28"
+    },
+    {
+      "title": "Labelled coherent coupling overcomes a topological precision limit in passive spectral sensing",
+      "summary": "Overlapping cavity resonances can conceal distinct local frequency shifts. A coherent excursion into an uncollected auxiliary mode supplies an independent spatial signature when its coupling setting is recorded. For one stationary collection port, equal linewidths and occupations, and bounded weak Hamiltonians, independent spectral moments impose a sharp topological exposure limit: resolving differential shifts at $d$ sites requires reference exposure $Θ(h^{-2}\\varepsilon^{-2(d-1)})$ on balls of radius $h\\le a\\varepsilon$, where $\\varepsilon$ is dimensionless splitting. For four sites, two labelled settings attain $Θ(h^{-2}\\varepsilon^{-4})$, optimal within the specified adaptive stationary amplitude controls; erasure restores the static law. At fixed fractional resolution, the exposure exponent falls from eight to six. These laws persist for independent bounded-brightness thermal modes and bounded unknown gains and flat backgrounds. A distinct calibrated auxiliary pole can outperform labels in local precision, while an unknown auxiliary shift restores the static exponent for this witness.",
+      "url": "http://arxiv.org/abs/2612.09060v2",
+      "authors": [
+        "Carolle Tchodimou",
+        "Jean-Pierre Tchapet Njafa",
+        "Serge Guy Nana Engo"
+      ],
+      "updated": "2026-12-28"
+    },
     {
       "title": "Port-Hamiltonian Electromagnetics: Interconnecting Circuits, Cables and Fields",
       "summary": "We survey the port-Hamiltonian formulation and interconnection of electrical circuits, transmission lines and electromagnetic fields. The resulting models involve differential-algebraic equations, partial differential equations in different space dimensions and partial differential-algebraic equations. A common input-output framework allows us to describe the exchange of power between these systems and to establish energy balances for the coupled models. We illustrate this approach by circuit-line coupling, the interconnection of circuits with Maxwell's equations and their magnetoquasistatic approximation, and the interaction of radiating cables with electromagnetic fields. Particular attention is paid to passivity and well-posedness of the interconnected systems.",
@@ -251,26 +271,6 @@
       "authors": [
         "Kevin Schäfers",
         "Michael Günther"
-      ],
-      "updated": "2026-11-19"
-    },
-    {
-      "title": "Merge Trees of Length-Filtered Lattice Knot Spaces",
-      "summary": "We study length-filtered BFACF graphs of self-avoiding polygons in the simple cubic lattice, emphasizing the birth and merging of connected components and the minimax length required to connect prescribed states. For the published shortest-layer censuses of $4_1$ and $6_3$, we compute BFACF merge trees: the former has four components at length 30 merging at 32, while the latter has twelve components at 40, two at 42, and one at 44. Completeness for the entire minimal layer is conditional on the published populations exhausting it (and on 40 being minimal for $6_3$). For one trefoil chirality, we certify six selected nonminimal components born at length 26, with merge heights 28 or 30 relative to the minimal branch. We characterize eventual connectivity of capped BFACF graphs in terms of bounded birth levels of strong local-minimum components. An explicit 64-edge Hamiltonian lattice unknot has no neutral or shortening BFACF move, and a verified BFACF path gives exact merge height 66 with the square. Our main new construction is a block substitution: every vertex of an arbitrary lattice polygon $Q$ is replaced by a $5\\times5\\times5$ Hamiltonian block with face-centred ports. For every knot type $K$ and every lattice polygon $Q$ of type $K$ with $m$ edges, this gives a BFACF-frozen polygon of the same oriented knot type and length $125m$. Consequently every knot type, of either chirality, has infinitely many nonminimal strong local-minimum births and lattice Gordian representatives, and its capped BFACF graphs are not eventually connected. Explicit coordinate data and independent BFACF local-move verifiers accompany the constructions. Unbounded minimax excess and analogous barriers in continuous ropelength-filtered knot spaces remain open.",
-      "url": "http://arxiv.org/abs/2605.25322v7",
-      "authors": [
-        "Makoto Ozawa"
-      ],
-      "updated": "2026-11-19"
-    },
-    {
-      "title": "Clause-Factored Bilateral State Grounding and Scoped Passivity for Counterfactual Open-World Deductive Reasoning",
-      "summary": "Open-World Assumption (OWA) deduction requires distinguishing provable facts (True), refutations (False), and unprovable statements (Unknown) across counterfactual edits and unseen domains. Sequence and latent-recurrent transformers rely on distributional shortcuts, whereas chain-of-thought language models incur high autoregressive latency. We decompose OWA deduction into a clause-factored bilateral grounder ($F$) and a deductive deliberation operator ($B$), forming $B \\circ F$ in Typed Edge-Factorized Bilateral Port-Hamiltonian Deliberation (TE-BPHD). Trained solely on three-way query labels without parsers or proof-depth annotations, TE-BPHD (37.85M parameters) maps clauses into a 1,440-dimensional Belnap space and propagates support through passivity-balanced implicit Port-Hamiltonian rule diodes. Across 17,036 locked ProofWriter test queries, TE-BPHD reaches 79.17 +/- 5.48% depth-5 counterfactual consistency (+23.83 to +38.67 percentage points over Seq2Seq T5, Flan-T5, and Recurrent-Depth T5) and 94.95 +/- 1.23% out-of-distribution (OOD) accuracy across 5,270 six-domain queries (92.54 +/- 3.38% macro-mean). On a paired 120-query OOD slice, TE-BPHD attains 93.61 +/- 4.59% versus 79.17% for 3-shot Qwen3-1.7B under a 2,048-token reasoning cap (+14.44 percentage points) at 9.44 versus 14,878.4 ms/query batch-16 NVIDIA L4 throughput. Operator interventions show that symmetric single-rule passivity prevents positive two-cycle modes seen in Gain-Matched Unilateral Horn (+50.00 percentage points counterfactual consistency), whereas unit-interval Grounded Product-T-Norm Logic Tensor Networks (LTN) achieve cycle-safe OOD transfer (94.50 +/- 0.87%) without linear solves, and multi-fact ParaRules prose exposes an upstream grounding trade-off (1.33 +/- 1.76% zero-shot vs. 34.11 +/- 5.01% with five-slot optimal-transport joint grounding).",
-      "url": "http://arxiv.org/abs/2609.37351v3",
-      "authors": [
-        "Zeyu Jia",
-        "Bo Yao",
-        "Zihao Yang"
       ],
       "updated": "2026-11-19"
     }
