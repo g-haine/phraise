@@ -1,6 +1,15 @@
 {
-  "generated_at": "2026-12-29T15:48:18Z",
+  "generated_at": "2026-12-30T15:13:53Z",
   "papers": [
+    {
+      "title": "Hypergraphs for system dynamics, Part I: duality, state-space realisations, and transducers",
+      "summary": "We develop a directed hypergraph framework for modelling interconnected physical systems across distinct energy domains. In contrast to classical linear graphs, the elements of a system are represented as vertices and its junctions as hyperedges, so that the hypergraph is read directly from a system diagram. Through and across variables are functions on the vertices, and the conservation laws are expressed by the incidence matrix and a vertex cycle matrix, whose associated spaces are orthogonal complements. We show that this hypergraph is the vertex-edge dual of the classical linear graph, with the same through and across variables, and that no planarity is required. We then give necessary and sufficient rank conditions, which exclude certain loops and cut-sets, under which the conservation laws and constitutive relations determine an explicit state-space model. For linear dissipators and possibly nonlinear energy storage, this model is port-Hamiltonian with feedthrough. Finally, we incorporate ideal transducers by allowing weighted incidence matrices, and extend the realisation results to multi-domain systems containing transducers. The framework captures the complete interconnection structure of a system, including its transducers, and so provides a starting point for studying how network topology shapes dynamics, and for hypergraph-based methods in the analysis and control of multi-domain physical systems.",
+      "url": "http://arxiv.org/abs/2612.45698v1",
+      "authors": [
+        "Chris Guiver"
+      ],
+      "updated": "2026-12-29"
+    },
     {
       "title": "Adaptive Rejection of Multisinusoidal Disturbances with Time-Varying Amplitudes and Frequencies in a Class of Nonlinear Systems",
       "summary": "Adaptive rejection of nonstationary multisinusoidal disturbances in nonlinear systems remains challenging when both amplitudes and frequencies are unknown and time varying. Existing approaches often rely on autonomous exosystems, strict Lyapunov conditions, or disturbance-parameter identification. This paper develops an adaptive rejection framework for a class of nonlinear multi-input systems subject to matched multisinusoidal disturbances with known upper bounds on the numbers of components. The amplitudes may be nonconvergent, while their variations and those of the frequencies satisfy distinct integrability conditions without requiring small variation rates. A stable filter and a frozen-time Sylvester identity yield a compact parameterization involving only frequency-dependent coefficients, without requiring an invertible Sylvester solution. An auxiliary dynamic extension ensures asymptotic state regulation and disturbance cancellation without persistent excitation, direct frequency estimation, or parameter-estimate convergence. The stability analysis accommodates non-strict nominal dissipation through a LaSalle-type invariance condition, providing regional convergence guarantees with conditions for global extension. For port-Hamiltonian systems, the extended closed loop admits an explicit port-Hamiltonian representation with additional parameter-variation terms, which reduces to an autonomous port-Hamiltonian system when the disturbance parameters are constant.",
@@ -261,16 +270,6 @@
         "Loris Könitzer",
         "Jonas Kirchhoff",
         "Thomas Berger"
-      ],
-      "updated": "2026-11-19"
-    },
-    {
-      "title": "A hierarchical splitting approach for N-split differential equations",
-      "summary": "We propose a hierarchical splitting approach that constructs splitting methods for N-split differential equations by iteratively applying splitting methods for two-split systems along a splitting tree. Since assigning methods of order p to all nodes of the tree yields a hierarchical splitting method of order p, the order theory for two-split systems carries over to any number of partitions. We derive explicit formulas for the leading-order error terms, investigate self-adjointness, and show that state-of-the-art composition approaches are contained in the resulting class as special cases. Augmenting the approach with multiple time stepping yields a framework at the intersection of geometric numerical integration and multirate integration, for which we characterize the computational order of a multirate integrator and introduce a reweighting of the multirate factors that reduces computational overhead, but can lead to an order reduction when applied within composition techniques. We further discuss principles for designing splitting trees, with particular attention to separable Hamiltonian systems and port-Hamiltonian systems. Numerical experiments for both classes demonstrate that the hierarchical splitting approach yields efficient methods for N-split systems. We find that the approach is particularly efficient when commutator-based splitting methods become available and the partitions evolve on distinct time scales.",
-      "url": "http://arxiv.org/abs/2601.12878v2",
-      "authors": [
-        "Kevin Schäfers",
-        "Michael Günther"
       ],
       "updated": "2026-11-19"
     }
