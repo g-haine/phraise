@@ -1,6 +1,15 @@
 {
-  "generated_at": "2026-12-30T15:13:53Z",
+  "generated_at": "2027-01-01T15:50:48Z",
   "papers": [
+    {
+      "title": "Implicit Port-Hamiltonian Dirac Structures and Lie-Algebraic Controllability of Foldable Mechanisms in Viscous Fluids",
+      "summary": "We present a geometric control and dynamical systems framework for hydrodynamically coupled foldable origami mechanisms in low-Reynolds-number creeping Stokes flow ($Re = 0$). Separating the structural and added-mass inertia tensor $M_k(q)$ from the uniformly coercive hydrodynamic pullback resistance tensor $G_k(q)$ ($0 < α_0 \\le α_1 < \\infty$), we formalize the fluid--structure system as an implicit differential-algebraic equation (DAE) port-Hamiltonian Dirac structure $\\mathcal{D}_{\\mathrm{Origami}}$ on $T^* M_k^{\\mathrm{reg}}$. Incorporating holonomic loop closures, enclosed fluid volume conservation, and hinge and viscous Stokes dissipation, we prove forward invariance away from kinematic singularities, global dissipative semiflow generation with energy contraction, and exponential trajectory error decay via a strict Lyapunov functional with position--momentum cross-terms. In the overdamped regime ($St \\to 0^+$) for neutrally buoyant, reflection-symmetric mechanisms, constrained singular perturbation theory yields the inertialess slow manifold on both the internal shape bundle and the principal bundle $P(M_k^{\\mathrm{reg}}, SE(2))$, recovering the Shapere--Wilczek connection 1-form $A(q)$. Using horizontal lifts, iterated Lie brackets ($W_1, W_2$), and non-vanishing gauge curvature determinants, we generalize Chow--Rashevsky nonholonomic controllability to $k$-link mechanisms on bounded-energy sublevel sets over generic regular submanifolds, proving full Lie-algebra rank ($\\operatorname{rank}(\\operatorname{Lie}) = d+3$). Finally, we demonstrate the framework on a three-dimensionally deforming, planar-locomoting closed four-bar origami micro-swimmer, deriving closed-form resistive-force coefficients, the curvature determinant, net geometric phase displacement under cyclic actuation, and numerical verification of $\\mathcal{O}(St)$ slow-manifold convergence.",
+      "url": "http://arxiv.org/abs/2612.49499v1",
+      "authors": [
+        "Pilhwa Lee"
+      ],
+      "updated": "2026-12-30"
+    },
     {
       "title": "Hypergraphs for system dynamics, Part I: duality, state-space realisations, and transducers",
       "summary": "We develop a directed hypergraph framework for modelling interconnected physical systems across distinct energy domains. In contrast to classical linear graphs, the elements of a system are represented as vertices and its junctions as hyperedges, so that the hypergraph is read directly from a system diagram. Through and across variables are functions on the vertices, and the conservation laws are expressed by the incidence matrix and a vertex cycle matrix, whose associated spaces are orthogonal complements. We show that this hypergraph is the vertex-edge dual of the classical linear graph, with the same through and across variables, and that no planarity is required. We then give necessary and sufficient rank conditions, which exclude certain loops and cut-sets, under which the conservation laws and constitutive relations determine an explicit state-space model. For linear dissipators and possibly nonlinear energy storage, this model is port-Hamiltonian with feedthrough. Finally, we incorporate ideal transducers by allowing weighted incidence matrices, and extend the realisation results to multi-domain systems containing transducers. The framework captures the complete interconnection structure of a system, including its transducers, and so provides a starting point for studying how network topology shapes dynamics, and for hypergraph-based methods in the analysis and control of multi-domain physical systems.",
@@ -261,17 +270,6 @@
         "Achraf Zinihi"
       ],
       "updated": "2026-11-20"
-    },
-    {
-      "title": "Funnel MPC for port-Hamiltonian systems",
-      "summary": "Port-Hamiltonian systems are an energy-based modelling formalism, that has strong ties to the physical models and allows interconnection of systems. Funnel MPC, a Model Predictive Control (MPC) scheme, allows for output tracking with prescribed error bounds. Earlier works focused on systems with stable internal dynamics, which typically excludes port-Hamiltonian systems. We introduce a modified stage cost design that takes into account the port-Hamiltonian structure of the system and allows deactivation of the funnel cost. We show initial and recursive feasibility for a class of port-Hamiltonian systems with relative degree one including unstable internal dynamics.",
-      "url": "http://arxiv.org/abs/2611.08015v2",
-      "authors": [
-        "Loris Könitzer",
-        "Jonas Kirchhoff",
-        "Thomas Berger"
-      ],
-      "updated": "2026-11-19"
     }
   ]
 }
